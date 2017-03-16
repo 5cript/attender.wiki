@@ -14,8 +14,8 @@ class tcp_stream_sink
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `public  explicit tcp_stream_sink(std::ostream * sink)` | 
-`public virtual uint64_t write(const char * data,uint64_t size)` | 
-`public virtual uint64_t write(std::vector< char > const & buffer,uint64_t amount)` | 
+`public virtual size_type write(const char * data,size_type size)` | 
+`public virtual size_type write(std::vector< char > const & buffer,size_type amount)` | 
 
 ## Members
 
@@ -28,7 +28,7 @@ class tcp_stream_sink
 
 
 ---
-#### `public virtual uint64_t write(const char * data,uint64_t size)` 
+#### `public virtual size_type write(const char * data,size_type size)` 
 
 
 
@@ -45,7 +45,7 @@ class tcp_stream_sink
 **Returns**: Returns the actual amount of bytes written to the sink.
 
 ---
-#### `public virtual uint64_t write(std::vector< char > const & buffer,uint64_t amount)` 
+#### `public virtual size_type write(std::vector< char > const & buffer,size_type amount)` 
 
 
 

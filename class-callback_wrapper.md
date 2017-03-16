@@ -1,7 +1,7 @@
 # class `callback_wrapper` 
 
 
-
+The callback wrapper provides javascript promise like .[then()](class-then()).[except()](class-except()) syntax.
 
 
 

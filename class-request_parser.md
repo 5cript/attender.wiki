@@ -14,7 +14,7 @@
 `public `[`request_header`](class-request_header)` get_header() const` | 
 `public bool finished() const` | 
 `public std::string & get_buffer()` | Returns the header buffer.
-`public std::string read_front(std::size_t length)` | Returns the first 'length' bytes from the header buffer and remote this from the buffer.
+`public std::string read_front(size_type length)` | Returns the first 'length' bytes from the header buffer and remote this from the buffer.
 `public bool is_buffer_empty() const` | 
 `public boost::optional< std::string > get_field(std::string const & key) const` | 
 
@@ -57,7 +57,7 @@ Returns the header buffer.
 The parser will consume from the front and upon finishing, this buffer will contain the rest that potentially contains the body.
 
 ---
-#### `public std::string read_front(std::size_t length)` 
+#### `public std::string read_front(size_type length)` 
 
 Returns the first 'length' bytes from the header buffer and remote this from the buffer.
 

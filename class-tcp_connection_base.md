@@ -5,7 +5,7 @@ class tcp_connection_base
   : public attender::tcp_connection_interface
 ```  
 
-
+A [tcp_connection_base](class-tcp_connection_base) provides common functionality for tcp connections.
 
 
 

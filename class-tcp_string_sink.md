@@ -14,8 +14,8 @@ class tcp_string_sink
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `public  explicit tcp_string_sink(std::string * sink)` | 
-`public uint64_t write(const char * data,std::size_t size)` | 
-`public uint64_t write(std::vector< char > const & buffer,std::size_t amount)` | 
+`public virtual size_type write(const char * data,size_type size)` | 
+`public virtual size_type write(std::vector< char > const & buffer,size_type amount)` | 
 
 ## Members
 
@@ -28,15 +28,35 @@ class tcp_string_sink
 
 
 ---
-#### `public uint64_t write(const char * data,std::size_t size)` 
+#### `public virtual size_type write(const char * data,size_type size)` 
+
+
+
+#### Parameters
+* `data` The data to write to the sink 
+
+
+* `size` The amount of bytes to write to the sink.
 
 
 
 
+
+**Returns**: Returns the actual amount of bytes written to the sink.
 
 ---
-#### `public uint64_t write(std::vector< char > const & buffer,std::size_t amount)` 
+#### `public virtual size_type write(std::vector< char > const & buffer,size_type amount)` 
+
+
+
+#### Parameters
+* `buffer` The data to write to the sink. 
+
+
+* `amount` The amount of bytes to write to the sink.
 
 
 
 
+
+**Returns**: Returns the actual amount of bytes written to the sink.

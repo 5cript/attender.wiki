@@ -1,7 +1,7 @@
 # class `date` 
 
 
-
+A date object used for date format conversion.
 
 
 

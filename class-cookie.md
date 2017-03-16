@@ -1,7 +1,7 @@
 # class `cookie` 
 
 
-
+A cookie helper class that contains cookie data and provides utilitarian functions.
 
 
 

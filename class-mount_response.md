@@ -1,7 +1,7 @@
 # class `mount_response` 
 
 
-
+A mount response is like a [response_handler](class-response_handler), but has much less functions.
 
 
 

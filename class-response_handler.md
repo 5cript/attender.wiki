@@ -1,7 +1,7 @@
 # class `response_handler` 
 
 
-
+The [response_handler](class-response_handler) is for everything writing and sending related.
 
 
 

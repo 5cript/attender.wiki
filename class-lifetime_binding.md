@@ -1,7 +1,7 @@
 # class `lifetime_binding` 
 
 
-
+Internal lifetime binder that combines the lifetime of the response and request object.
 
 
 

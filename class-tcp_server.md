@@ -5,7 +5,7 @@ class tcp_server
   : public attender::tcp_basic_server
 ```  
 
-
+An insecure server.
 
 
 

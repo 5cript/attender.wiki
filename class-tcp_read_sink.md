@@ -11,10 +11,10 @@
 --------------------------------|---------------------------------------------
 `public  tcp_read_sink()` | 
 `public virtual  ~tcp_read_sink() = default` | 
-`public uint64_t write(const char * data,uint64_t size)` | 
-`public uint64_t write(std::vector< char > const & buffer,uint64_t amount)` | 
-`public uint64_t get_total_bytes_written() const` | 
-`protected uint64_t written_bytes_` | 
+`public size_type write(const char * data,size_type size)` | 
+`public size_type write(std::vector< char > const & buffer,size_type amount)` | 
+`public size_type get_total_bytes_written() const` | 
+`protected size_type written_bytes_` | 
 
 ## Members
 
@@ -35,7 +35,7 @@
 
 
 ---
-#### `public uint64_t write(const char * data,uint64_t size)` 
+#### `public size_type write(const char * data,size_type size)` 
 
 
 
@@ -52,7 +52,7 @@
 **Returns**: Returns the actual amount of bytes written to the sink.
 
 ---
-#### `public uint64_t write(std::vector< char > const & buffer,uint64_t amount)` 
+#### `public size_type write(std::vector< char > const & buffer,size_type amount)` 
 
 
 
@@ -69,14 +69,14 @@
 **Returns**: Returns the actual amount of bytes written to the sink.
 
 ---
-#### `public uint64_t get_total_bytes_written() const` 
+#### `public size_type get_total_bytes_written() const` 
 
 
 
 **Returns**: Returns the total amount of bytes that were written using this particular sink instance.
 
 ---
-#### `protected uint64_t written_bytes_` 
+#### `protected size_type written_bytes_` 
 
 
 

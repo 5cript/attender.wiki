@@ -1,7 +1,7 @@
 # class `request_router` 
 
 
-
+The request router maps paths to handler functions.
 
 
 

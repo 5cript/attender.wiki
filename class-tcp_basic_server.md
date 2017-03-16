@@ -5,7 +5,7 @@ class tcp_basic_server
   : public attender::tcp_server_interface
 ```  
 
-
+The server base, that combines common functionality of all server types.
 
 
 

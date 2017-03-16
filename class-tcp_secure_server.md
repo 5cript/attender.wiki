@@ -5,7 +5,7 @@ class tcp_secure_server
   : public attender::tcp_basic_server
 ```  
 
-
+A secure SSL/TLS server.
 
 
 

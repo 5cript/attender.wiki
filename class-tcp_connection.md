@@ -5,7 +5,7 @@ class tcp_connection
   : public attender::tcp_connection_base< asio::ip::tcp::socket >
 ```  
 
-
+An unsecure tcp connection.
 
 
 

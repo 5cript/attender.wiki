@@ -1,7 +1,7 @@
 # class `request_handler` 
 
 
-
+The [request_handler](class-request_handler) is for anything request and reading related.
 
 
 
@@ -12,9 +12,9 @@
 `public  explicit request_handler(`[`tcp_connection_interface`](class-tcp_connection_interface)` * connection) noexcept` | 
 `public  ~request_handler()` | 
 `public `[`request_header`](class-request_header)` get_header() const` | Returns the request header.
-`public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::ostream & stream,uint64_t max)` | Reads tcp-stream contents to the provided sink (in this case an ostream).
-`public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::string & str,uint64_t max)` | Reads tcp-stream contents to the provided sink (in this case a string).
-`public uint64_t get_read_amount() const` | Returns the amount of total bytes read in the last read call that was issued.
+`public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::ostream & stream,size_type max)` | Reads tcp-stream contents to the provided sink (in this case an ostream).
+`public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::string & str,size_type max)` | Reads tcp-stream contents to the provided sink (in this case a string).
+`public size_type get_read_amount() const` | Returns the amount of total bytes read in the last read call that was issued.
 `public std::string hostname() const` | Contains the hostname derived from the Host HTTP header.
 `public std::string ip() const` | Contains the remote IP address of the request.
 `public std::string method() const` | Returns a string corresponding to the HTTP method of the request: GET, POST, PUT, and so on.
@@ -52,7 +52,7 @@ Returns the request header.
 **Returns**: A http request header.
 
 ---
-#### `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::ostream & stream,uint64_t max)` 
+#### `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::ostream & stream,size_type max)` 
 
 Reads tcp-stream contents to the provided sink (in this case an ostream).
 
@@ -68,7 +68,7 @@ Do not start multiple read operations at the same time! This will crash you!
 * `max` The maximum amount of bytes to read. If max = 0, there is no limit.
 
 ---
-#### `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::string & str,uint64_t max)` 
+#### `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::string & str,size_type max)` 
 
 Reads tcp-stream contents to the provided sink (in this case a string).
 
@@ -84,7 +84,7 @@ Do not start multiple read operations at the same time! This will crash you!
 * `max` The maximum amount of bytes to read. If max = 0, there is no limit.
 
 ---
-#### `public uint64_t get_read_amount() const` 
+#### `public size_type get_read_amount() const` 
 
 Returns the amount of total bytes read in the last read call that was issued.
 

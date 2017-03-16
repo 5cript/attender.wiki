@@ -5,7 +5,7 @@ class tcp_secure_connection
   : public attender::tcp_connection_base< boost::asio::ssl::stream< boost::asio::ip::tcp::socket > >
 ```  
 
-
+A secure tcp connection.
 
 
 

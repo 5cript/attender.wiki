@@ -1,7 +1,7 @@
 # class `connection_manager` 
 
 
-
+The connection manager holds all active connections.
 
 
 
