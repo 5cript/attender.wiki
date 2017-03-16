@@ -25,7 +25,7 @@
 `class `[``response_handler``](#classattender_1_1response__handler)    | 
 `class `[``response_header``](#classattender_1_1response__header)    | 
 `class `[``route``](#classattender_1_1route)    | 
-`class `[``session``](#classattender_1_1session)    | 
+`class `[``session``](#class-session)    | 
 `class `[``session_cookie_generator_interface``](#classattender_1_1session__cookie__generator__interface)    | 
 `class `[``session_data``](#classattender_1_1session__data)    | 
 `class `[``session_manager``](#classattender_1_1session__manager)    | 
