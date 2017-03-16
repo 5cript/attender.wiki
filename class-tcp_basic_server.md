@@ -189,8 +189,7 @@ Returns a pointer to the connection manager.
 It holds all active connections.
 
 
-#### Returns
-Returns a pointer to the [connection_manager](class-connection_manager).
+#### Returns: Returns a pointer to the [connection_manager](class-connection_manager).
 
 ---
 #### `public void mount(std::string const & root_path,std::string const & path_template,mount_callback const & on_connect,mount_option_set const & supported_methods)` 

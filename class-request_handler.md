@@ -49,8 +49,7 @@
 
 Returns the request header.
 
-#### Returns
-A http request header.
+#### Returns: A http request header.
 
 ---
 #### `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::ostream & stream,uint64_t max)` 
@@ -99,8 +98,7 @@ Contains the hostname derived from the Host HTTP header.
 When the trust proxy setting does not evaluate to false, this property will instead have the value of the X-Forwarded-Host header field. This header can be set by the client or by the proxy.
 
 
-#### Returns
-Returns host name from header.
+#### Returns: Returns host name from header.
 
 ---
 #### `public std::string ip() const` 
@@ -110,24 +108,21 @@ Contains the remote IP address of the request.
 This ip is taken from the system.
 
 
-#### Returns
-remote ip.
+#### Returns: remote ip.
 
 ---
 #### `public std::string method() const` 
 
 Returns a string corresponding to the HTTP method of the request: GET, POST, PUT, and so on.
 
-#### Returns
-request method / verb.
+#### Returns: request method / verb.
 
 ---
 #### `public std::string url() const` 
 
 Returns the original request url.
 
-#### Returns
-request url.
+#### Returns: request url.
 
 ---
 #### `public std::string param(std::string const & key) const` 
@@ -144,16 +139,14 @@ e.g.: /api/:param1/:param2, :param1 and :param2 are the parameters.
 
 
 
-#### Returns
-Returns the path part that contains the key.
+#### Returns: Returns the path part that contains the key.
 
 ---
 #### `public std::string path() const` 
 
 Contains the path part of the request URL.
 
-#### Returns
-Returns a path, such as /api/path
+#### Returns: Returns a path, such as /api/path
 
 ---
 #### `public std::string protocol() const` 
@@ -191,8 +184,7 @@ e.g.: get_header_field("Host") -> "localhost".
 
 
 
-#### Returns
-The Header fields value or boost::none.
+#### Returns: The Header fields value or boost::none.
 
 ---
 #### `public boost::optional< std::string > get_cookie_value(std::string const & name) const` 
@@ -206,5 +198,4 @@ Returns a cookie field from the request header.
 
 
 
-#### Returns
-The cookie value or boost::none.
+#### Returns: The cookie value or boost::none.

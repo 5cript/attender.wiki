@@ -63,8 +63,7 @@ If the header is not already set, it creates the header with the specified value
 
 
 
-#### Returns
-*this for chaining.
+#### Returns: *this for chaining.
 
 ---
 #### `public `[`response_handler`](class-response_handler)` & set(std::string const & field,std::string const & value)` 
@@ -81,8 +80,7 @@ Sets the response�s HTTP header field to value.
 
 
 
-#### Returns
-*this for chaining.
+#### Returns: *this for chaining.
 
 ---
 #### `public `[`response_handler`](class-response_handler)` & status(int code)` 
@@ -96,8 +94,7 @@ Sets the response code.
 
 
 
-#### Returns
-*this for chaining.
+#### Returns: *this for chaining.
 
 ---
 #### `public `[`response_handler`](class-response_handler)` & type(std::string const & mime)` 
@@ -114,8 +111,7 @@ If the string contains a slash, it will just take the parameter "mime" as the ty
 
 
 
-#### Returns
-*this for chaining.
+#### Returns: *this for chaining.
 
 ---
 #### `public void send(std::string const & body)` 

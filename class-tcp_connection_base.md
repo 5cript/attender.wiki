@@ -127,24 +127,21 @@ This will overwrite the buffer.
 
 Returns the amount of bytes that remain in the read buffer.
 
-#### Returns
-A number of bytes that can be taken from the buffer.
+#### Returns: A number of bytes that can be taken from the buffer.
 
 ---
 #### `public inline virtual buffer_iterator begin() const` 
 
 Returns the beginning of the read buffer.
 
-#### Returns
-An iterator to the read buffer.
+#### Returns: An iterator to the read buffer.
 
 ---
 #### `public inline virtual buffer_iterator end() const` 
 
 Returns the end of the read buffer.
 
-#### Returns
-An iterator to the read buffer.
+#### Returns: An iterator to the read buffer.
 
 ---
 #### `public inline virtual std::vector< char > & get_read_buffer()` 
@@ -172,16 +169,14 @@ Return the associated socket.
 
 Returns the remote host address.
 
-#### Returns
-empty string on fail, or address on success.
+#### Returns: empty string on fail, or address on success.
 
 ---
 #### `public inline virtual unsigned short get_remote_port() const` 
 
 Returns the remote host port.
 
-#### Returns
-0 on failure, or any other number that is the port (on success).
+#### Returns: 0 on failure, or any other number that is the port (on success).
 
 ---
 #### `protected `[`tcp_server_interface`](class-tcp_server_interface)` * parent_` 
