@@ -18,7 +18,7 @@
 `class `[``memory_session_storage``](#class-memory_session_storage)    | 
 `class `[``mount_response``](#class-mount_response)    | 
 `class `[``path_part``](#class-path_part)    | 
-`class `[``request_handler``](class-request_handler.md)    | 
+`class `[``request_handler``](class-request_handler)    | 
 `class `[``request_header``](#class-request_header)    | 
 `class `[``request_parser``](#class-request_parser)    | 
 `class `[``request_router``](#class-request_router)    | 
