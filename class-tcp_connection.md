@@ -1,4 +1,3 @@
----
 # class `tcp_connection` 
 
 ```
@@ -26,17 +25,14 @@ class tcp_connection
 
 
 
-
 ---
 #### `public  ~tcp_connection() = default` 
 
 
 
 
-
 ---
 #### `public virtual void shutdown()` 
-
 
 
 

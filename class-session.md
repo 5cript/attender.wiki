@@ -1,4 +1,3 @@
----
 # class `session` 
 
 
@@ -21,10 +20,8 @@
 
 
 
-
 ---
 #### `public std::string id() const` 
-
 
 
 

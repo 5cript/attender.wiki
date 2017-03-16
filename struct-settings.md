@@ -1,4 +1,3 @@
----
 # struct `settings` 
 
 
@@ -16,7 +15,6 @@
 
 ---
 #### `public bool trust_proxy` 
-
 
 
 

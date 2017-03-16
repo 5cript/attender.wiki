@@ -1,4 +1,3 @@
----
 # class `ssl_context_interface` 
 
 
@@ -21,10 +20,8 @@
 
 
 
-
 ---
 #### `public inline virtual  ~ssl_context_interface()` 
-
 
 
 

@@ -1,4 +1,3 @@
----
 # class `tcp_secure_connection` 
 
 ```
@@ -27,10 +26,8 @@ class tcp_secure_connection
 
 
 
-
 ---
 #### `public inline  ~tcp_secure_connection()` 
-
 
 
 
@@ -41,10 +38,8 @@ class tcp_secure_connection
 
 
 
-
 ---
 #### `public ssl_socket_type * get_secure_socket()` 
-
 
 
 

@@ -1,4 +1,3 @@
----
 # class `tcp_server` 
 
 ```
@@ -26,17 +25,14 @@ class tcp_server
 
 
 
-
 ---
 #### `public  ~tcp_server() = default` 
 
 
 
 
-
 ---
 #### `protected virtual void do_accept()` 
-
 
 
 

@@ -1,4 +1,3 @@
----
 # struct `stream_keeper` 
 
 
@@ -22,17 +21,14 @@
 
 
 
-
 ---
 #### `public inline  stream_keeper(std::istream & stream)` 
 
 
 
 
-
 ---
 #### `public inline  operator std::istream &()` 
-
 
 
 

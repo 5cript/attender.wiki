@@ -1,4 +1,3 @@
----
 # class `thread_pooler` 
 
 ```
@@ -27,10 +26,8 @@ class thread_pooler
 
 
 
-
 ---
 #### `public  ~thread_pooler()` 
-
 
 
 
@@ -41,11 +38,9 @@ class thread_pooler
 Setups the [async_model](class-async_model).
 
 Must be overridden by the deriving class. The subclass can decide to call this by default on construction. There may be instances however, where setup on construction is undesirable, or impossible.
-
 ---
 #### `protected virtual void teardown_impl()` 
 
 Tears down the internals.
-
 
 

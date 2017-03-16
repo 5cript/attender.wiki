@@ -1,4 +1,3 @@
----
 # class `route` 
 
 
@@ -23,10 +22,8 @@
 
 
 
-
 ---
 #### `public bool matches(`[`request_header`](class-request_header)` const & header) const` 
-
 
 
 
@@ -37,10 +34,8 @@
 
 
 
-
 ---
 #### `public connected_callback get_callback() const` 
-
 
 
 

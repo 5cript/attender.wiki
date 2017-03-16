@@ -1,4 +1,3 @@
----
 # class `tcp_stream_device` 
 
 
@@ -21,10 +20,8 @@
 
 
 
-
 ---
 #### `public inline std::streamsize read(char_type * s,std::streamsize n)` 
-
 
 
 

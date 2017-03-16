@@ -1,4 +1,3 @@
----
 # class `async_model` 
 
 
@@ -27,10 +26,8 @@
 Every model has to be tore down on destruction.
 
 
-
 ---
 #### `public  async_model() = default` 
-
 
 
 
@@ -41,10 +38,8 @@ Every model has to be tore down on destruction.
 
 
 
-
 ---
 #### `public `[`async_model`](class-async_model)` & operator=(`[`async_model`](class-async_model)` const &) = delete` 
-
 
 
 
@@ -55,10 +50,8 @@ Every model has to be tore down on destruction.
 
 
 
-
 ---
 #### `public void teardown()` 
-
 
 
 
@@ -69,11 +62,9 @@ Every model has to be tore down on destruction.
 Setups the [async_model](class-async_model).
 
 Must be overridden by the deriving class. The subclass can decide to call this by default on construction. There may be instances however, where setup on construction is undesirable, or impossible.
-
 ---
 #### `protected void teardown_impl()` 
 
 Tears down the internals.
-
 
 

@@ -1,4 +1,3 @@
----
 # class `tcp_read_sink` 
 
 
@@ -26,10 +25,8 @@
 
 #### Parameters
 * `max_bytes` The parameter configures the maximum amount of bytes that this sink accepts. If this number is exceeded,
-
 ---
 #### `public virtual  ~tcp_read_sink() = default` 
-
 
 
 
@@ -51,7 +48,6 @@
 
 #### Returns
 Returns the actual amount of bytes written to the sink.
-
 ---
 #### `public uint64_t write(std::vector< char > const & buffer,uint64_t amount)` 
 
@@ -69,7 +65,6 @@ Returns the actual amount of bytes written to the sink.
 
 #### Returns
 Returns the actual amount of bytes written to the sink.
-
 ---
 #### `public uint64_t get_total_bytes_written() const` 
 
@@ -77,10 +72,8 @@ Returns the actual amount of bytes written to the sink.
 
 #### Returns
 Returns the total amount of bytes that were written using this particular sink instance.
-
 ---
 #### `protected uint64_t written_bytes_` 
-
 
 
 

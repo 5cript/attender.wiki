@@ -1,4 +1,3 @@
----
 # class `tcp_connection_interface` 
 
 
@@ -38,10 +37,8 @@
 
 
 
-
 ---
 #### `public void stop()` 
-
 
 
 
@@ -52,10 +49,8 @@
 
 
 
-
 ---
 #### `public void read()` 
-
 
 
 
@@ -66,10 +61,8 @@
 
 
 
-
 ---
 #### `public void write(std::string const & string,write_callback handler)` 
-
 
 
 
@@ -80,10 +73,8 @@
 
 
 
-
 ---
 #### `public std::size_t ready_count() const` 
-
 
 
 
@@ -94,10 +85,8 @@
 
 
 
-
 ---
 #### `public buffer_iterator end() const` 
-
 
 
 
@@ -108,10 +97,8 @@
 
 
 
-
 ---
 #### `public std::string get_remote_address() const` 
-
 
 
 
@@ -122,10 +109,8 @@
 
 
 
-
 ---
 #### `public `[`tcp_server_interface`](class-tcp_server_interface)` * get_parent()` 
-
 
 
 
@@ -136,10 +121,8 @@
 
 
 
-
 ---
 #### `public boost::asio::ip::tcp::socket::lowest_layer_type * get_socket()` 
-
 
 
 
@@ -150,17 +133,14 @@
 
 
 
-
 ---
 #### `public `[`response_handler`](class-response_handler)` & get_response_handler()` 
 
 
 
 
-
 ---
 #### `public `[`request_handler`](class-request_handler)` & get_request_handler()` 
-
 
 
 

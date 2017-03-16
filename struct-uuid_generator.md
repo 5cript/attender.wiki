@@ -1,4 +1,3 @@
----
 # struct `uuid_generator` 
 
 

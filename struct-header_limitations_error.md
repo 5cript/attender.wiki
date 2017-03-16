@@ -1,4 +1,3 @@
----
 # struct `header_limitations_error` 
 
 ```
@@ -20,7 +19,6 @@ struct header_limitations_error
 
 ---
 #### `public template<typename T>`  <br/>`inline  header_limitations_error(T && msg)` 
-
 
 
 

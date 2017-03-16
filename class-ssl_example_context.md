@@ -1,4 +1,3 @@
----
 # class `ssl_example_context` 
 
 ```
@@ -30,10 +29,8 @@ It only supports PEM format keys, not ASN1, even though boost does.
 
 
 
-
 ---
 #### `public  ssl_example_context(std::string const & private_key_file,std::string const & certificate_file,password_callback_type passphrase_provider)` 
-
 
 
 
@@ -44,17 +41,14 @@ It only supports PEM format keys, not ASN1, even though boost does.
 
 
 
-
 ---
 #### `public  ~ssl_example_context() = default` 
 
 
 
 
-
 ---
 #### `public virtual boost::asio::ssl::context * get_ssl_context()` 
-
 
 
 

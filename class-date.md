@@ -1,4 +1,3 @@
----
 # class `date` 
 
 
@@ -23,12 +22,10 @@
 Creates a time date object from a specific time point.
 
 
-
 ---
 #### `public  date()` 
 
 Creates a time date object from "system_clock::now".
-
 
 
 ---
@@ -37,11 +34,9 @@ Creates a time date object from "system_clock::now".
 Returns a reference to the contained time point.
 
 Meant to be modified using STL means and ways. No need to reimplement the stuff here.
-
 ---
 #### `public std::string to_gmt_string() const` 
 
 Converts the contained time point to a time format representation specified in RFC 2616 Section 3.3.1.
-
 
 

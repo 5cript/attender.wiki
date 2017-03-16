@@ -1,4 +1,3 @@
----
 # class `session_manager` 
 
 
@@ -26,10 +25,8 @@
 
 
 
-
 ---
 #### `public template<typename SessionT>`  <br/>`inline session_state load_session(std::string const & session_cookie_name,SessionT & session,`[`request_handler`](class-request_handler)` * req)` 
-
 
 
 
@@ -40,10 +37,8 @@
 
 
 
-
 ---
 #### `public template<typename SessionT>`  <br/>`inline void save_session(SessionT const & session)` 
-
 
 
 
@@ -54,17 +49,14 @@
 
 
 
-
 ---
 #### `public template<typename SessionT>`  <br/>`inline void terminate_session(SessionT const & session)` 
 
 
 
 
-
 ---
 #### `public template<typename SessionT>`  <br/>`inline void terminate_session(boost::optional< SessionT > const & session)` 
-
 
 
 

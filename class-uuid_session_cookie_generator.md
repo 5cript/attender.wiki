@@ -1,4 +1,3 @@
----
 # class `uuid_session_cookie_generator` 
 
 ```
@@ -35,7 +34,6 @@ UUID session generator using the given options.
 
 
 * `domain` the domain this cookie is valid for.
-
 ---
 #### `public  uuid_session_cookie_generator(bool secure,uint64_t max_age,bool http_only,std::string domain)` 
 
@@ -52,4 +50,3 @@ UUID session generator using the given options.
 
 
 * `domain` the domain this cookie is valid for.
-

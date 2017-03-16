@@ -1,4 +1,3 @@
----
 # class `mount_response` 
 
 
@@ -37,7 +36,6 @@ If the header is not already set, it creates the header with the specified value
 
 #### Returns
 *this for chaining.
-
 ---
 #### `public `[`mount_response`](class-mount_response)` & set(std::string const & field,std::string const & value)` 
 
@@ -55,7 +53,6 @@ Sets the response�s HTTP header field to value.
 
 #### Returns
 *this for chaining.
-
 ---
 #### `public `[`mount_response`](class-mount_response)` & try_set(std::string const & field,std::string const & value)` 
 
@@ -73,10 +70,8 @@ Sets the response�s HTTP header field to value, if not set.
 
 #### Returns
 *this for chaining.
-
 ---
 #### `public void to_response(`[`response_handler`](class-response_handler)` & res) const` 
-
 
 
 

@@ -1,4 +1,3 @@
----
 # class `session_data` 
 
 
@@ -22,17 +21,14 @@
 
 
 
-
 ---
 #### `public void deserialize(std::string const & data)` 
 
 
 
 
-
 ---
 #### `public virtual  ~session_data() = default` 
-
 
 
 

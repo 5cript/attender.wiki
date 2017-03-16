@@ -1,4 +1,3 @@
----
 # class `path_part` 
 
 
@@ -24,10 +23,8 @@
 
 
 
-
 ---
 #### `public bool is_parameter() const` 
-
 
 
 
@@ -38,17 +35,14 @@
 
 
 
-
 ---
 #### `public std::regex get_pattern() const` 
 
 
 
 
-
 ---
 #### `public bool matches(std::string const & str) const` 
-
 
 
 

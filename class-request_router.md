@@ -1,4 +1,3 @@
----
 # class `request_router` 
 
 
@@ -23,10 +22,8 @@
 
 
 
-
 ---
 #### `public void add_route(`[`route`](class-route)` const & r)` 
-
 
 
 
@@ -37,10 +34,8 @@
 
 
 
-
 ---
 #### `public boost::optional< `[`route`](class-route)` > find_route(`[`request_header`](class-request_header)` const & header) const` 
-
 
 
 

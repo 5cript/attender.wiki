@@ -1,4 +1,3 @@
----
 # struct `request_header_intermediate` 
 
 
@@ -25,10 +24,8 @@
 
 
 
-
 ---
 #### `public std::string url` 
-
 
 
 
@@ -39,10 +36,8 @@
 
 
 
-
 ---
 #### `public std::string version` 
-
 
 
 
@@ -53,10 +48,8 @@
 
 
 
-
 ---
 #### `public std::unordered_map< std::string, std::string > cookies` 
-
 
 
 

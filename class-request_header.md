@@ -1,4 +1,3 @@
----
 # class `request_header` 
 
 
@@ -34,10 +33,8 @@
 
 
 
-
 ---
 #### `public std::string get_method() const` 
-
 
 
 
@@ -48,10 +45,8 @@
 
 
 
-
 ---
 #### `public std::string get_protocol() const` 
-
 
 
 
@@ -62,10 +57,8 @@
 
 
 
-
 ---
 #### `public std::string get_fragment() const` 
-
 
 
 
@@ -76,10 +69,8 @@
 
 
 
-
 ---
 #### `public boost::optional< std::string > get_query(std::string const & key) const` 
-
 
 
 
@@ -90,10 +81,8 @@
 
 
 
-
 ---
 #### `public  request_header() = default` 
-
 
 
 
@@ -104,10 +93,8 @@
 
 
 
-
 ---
 #### `public  request_header(`[`request_header`](class-request_header)` const &) = default` 
-
 
 
 
@@ -118,17 +105,14 @@
 
 
 
-
 ---
 #### `public `[`request_header`](class-request_header)` & operator=(`[`request_header`](class-request_header)` const &) = default` 
 
 
 
 
-
 ---
 #### `public `[`request_header`](class-request_header)` & operator=(`[`request_header`](class-request_header)` &&) = default` 
-
 
 
 

@@ -1,4 +1,3 @@
----
 # class `tcp_server_interface` 
 
 
@@ -24,10 +23,8 @@
 
 
 
-
 ---
 #### `public void start(std::string const & port,std::string const & host)` 
-
 
 
 
@@ -38,17 +35,14 @@
 
 
 
-
 ---
 #### `public `[`settings`](class-settings)` get_settings() const` 
 
 
 
 
-
 ---
 #### `public `[`connection_manager`](class-connection_manager)` * get_connections()` 
-
 
 
 
