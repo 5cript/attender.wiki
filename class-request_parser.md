@@ -20,8 +20,10 @@
 
 ## Members
 
+
 ---
 #### `public  request_parser()` 
+
 
 
 
@@ -33,6 +35,7 @@
 
 #### Returns
 Returns true if the parser finished parsing the header.
+
 ---
 #### `public `[`request_header`](class-request_header)` get_header() const` 
 
@@ -40,6 +43,7 @@ Returns true if the parser finished parsing the header.
 
 #### Returns
 Returns the parsed header.
+
 ---
 #### `public bool finished() const` 
 
@@ -47,12 +51,14 @@ Returns the parsed header.
 
 #### Returns
 Returns true, if the header end was consumed by the parser.
+
 ---
 #### `public std::string & get_buffer()` 
 
 Returns the header buffer.
 
 The parser will consume from the front and upon finishing, this buffer will contain the rest that potentially contains the body.
+
 ---
 #### `public std::string read_front(std::size_t length)` 
 
@@ -67,6 +73,7 @@ Returns the first 'length' bytes from the header buffer and remote this from the
 
 #### Returns
 Returns the read string. Warning: this might be smaller than 'length'.
+
 ---
 #### `public bool is_buffer_empty() const` 
 
@@ -74,6 +81,7 @@ Returns the read string. Warning: this might be smaller than 'length'.
 
 #### Returns
 [get_buffer()](class-get_buffer()).empty();
+
 ---
 #### `public boost::optional< std::string > get_field(std::string const & key) const` 
 

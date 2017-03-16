@@ -31,10 +31,12 @@
 
 ## Members
 
+
 ---
 #### `public  explicit cookie()` 
 
 Creates a fresh session cookie.
+
 
 
 ---
@@ -43,10 +45,12 @@ Creates a fresh session cookie.
 Create a cookie, setting only name and value.
 
 
+
 ---
 #### `public `[`cookie`](class-cookie)` & set_name(std::string const & name)` 
 
 Set cookie name.
+
 
 
 ---
@@ -55,10 +59,12 @@ Set cookie name.
 Set cookie value.
 
 
+
 ---
 #### `public `[`cookie`](class-cookie)` & set_expiry(`[`date`](class-date)` const & expires)` 
 
 Set cookie expiration date.
+
 
 
 ---
@@ -67,6 +73,7 @@ Set cookie expiration date.
 Removes the expiration date.
 
 All cookies are session cookies after creation, so no need to call this for fresh cookies.
+
 ---
 #### `public `[`cookie`](class-cookie)` & set_secure(bool secure)` 
 
@@ -74,6 +81,7 @@ Set whether or not the cookie shall be a secure cookie.
 
 #### Parameters
 * `secure` The cookie will only be used over HTTPS if true.
+
 ---
 #### `public `[`cookie`](class-cookie)` & set_http_only(bool http_only)` 
 
@@ -84,10 +92,12 @@ This feature implemented by some browsers reduces XSS vulnerability.
 
 #### Parameters
 * `http_only` The cookie will not be accessible by JavaScript etc when true.
+
 ---
 #### `public `[`cookie`](class-cookie)` & set_domain(std::string const & domain)` 
 
 Set the Domain attribute of the cookie.
+
 
 
 ---
@@ -96,10 +106,12 @@ Set the Domain attribute of the cookie.
 Set the path on which the cookie shall be accessible from.
 
 
+
 ---
 #### `public `[`cookie`](class-cookie)` & set_max_age(uint64_t age)` 
 
 Set the path on which the cookie shall be accessible from.
+
 
 
 ---
@@ -108,10 +120,12 @@ Set the path on which the cookie shall be accessible from.
 Returns the cookie name.
 
 
+
 ---
 #### `public std::string get_value() const` 
 
 Returns the cookie value.
+
 
 
 ---
@@ -120,10 +134,12 @@ Returns the cookie value.
 Returns whether the cookie is secure or not.
 
 
+
 ---
 #### `public bool is_http_only() const` 
 
 Returns whether the cookie is "HttpOnly" or not.
+
 
 
 ---
@@ -132,16 +148,19 @@ Returns whether the cookie is "HttpOnly" or not.
 Returns the path attribution.
 
 
+
 ---
 #### `public std::string get_domain() const` 
 
 Returns the domain attribution.
 
 
+
 ---
 #### `public uint64_t get_max_age() const` 
 
 Get the maximum age of the cookie.
+
 
 
 ---

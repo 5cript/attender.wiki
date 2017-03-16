@@ -18,8 +18,10 @@
 
 ## Members
 
+
 ---
 #### `public std::string method` 
+
 
 
 
@@ -30,8 +32,10 @@
 
 
 
+
 ---
 #### `public std::string protocol` 
+
 
 
 
@@ -42,8 +46,10 @@
 
 
 
+
 ---
 #### `public std::unordered_map< std::string, std::string > fields` 
+
 
 
 

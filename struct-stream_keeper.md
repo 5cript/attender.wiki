@@ -15,14 +15,17 @@
 
 ## Members
 
+
 ---
 #### `public std::istream * stream` 
 
 
 
 
+
 ---
 #### `public inline  stream_keeper(std::istream & stream)` 
+
 
 
 

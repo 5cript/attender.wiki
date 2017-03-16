@@ -17,8 +17,10 @@
 
 ## Members
 
+
 ---
 #### `public  path_part(std::string const & part)` 
+
 
 
 
@@ -29,14 +31,17 @@
 
 
 
+
 ---
 #### `public std::string get_template() const` 
 
 
 
 
+
 ---
 #### `public std::regex get_pattern() const` 
+
 
 
 

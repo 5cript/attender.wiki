@@ -19,14 +19,17 @@ class tcp_connection
 
 ## Members
 
+
 ---
 #### `public  explicit tcp_connection(`[`tcp_server_interface`](class-tcp_server_interface)` * parent,boost::asio::ip::tcp::socket && socket)` 
 
 
 
 
+
 ---
 #### `public  ~tcp_connection() = default` 
+
 
 
 

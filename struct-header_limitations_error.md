@@ -17,6 +17,7 @@ struct header_limitations_error
 
 ## Members
 
+
 ---
 #### `public template<typename T>`  <br/>`inline  header_limitations_error(T && msg)` 
 

@@ -16,8 +16,10 @@
 
 ## Members
 
+
 ---
 #### `public  route(std::string method,std::string const & path_template,connected_callback const & callback)` 
+
 
 
 
@@ -28,8 +30,10 @@
 
 
 
+
 ---
 #### `public std::unordered_map< std::string, std::string > get_path_parameters(std::string const & path) const` 
+
 
 
 

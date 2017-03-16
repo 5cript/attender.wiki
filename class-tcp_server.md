@@ -19,14 +19,17 @@ class tcp_server
 
 ## Members
 
+
 ---
 #### `public  tcp_server(asio::io_service * service,error_callback on_error,`[`settings`](class-settings)` setting)` 
 
 
 
 
+
 ---
 #### `public  ~tcp_server() = default` 
+
 
 
 

@@ -44,8 +44,10 @@ class tcp_connection_base
 
 ## Members
 
+
 ---
 #### `public inline  explicit tcp_connection_base(`[`tcp_server_interface`](class-tcp_server_interface)` * parent,SocketT * socket)` 
+
 
 
 
@@ -56,8 +58,10 @@ class tcp_connection_base
 
 
 
+
 ---
 #### `public inline  ~tcp_connection_base()` 
+
 
 
 
@@ -68,10 +72,12 @@ class tcp_connection_base
 Starts asynchronous reading.
 
 
+
 ---
 #### `public inline virtual void stop()` 
 
 Closes the socket and aborts all messaging Also removes the livetime bindings.
+
 
 
 ---
@@ -80,28 +86,33 @@ Closes the socket and aborts all messaging Also removes the livetime bindings.
 Gracefully shuts the socket down.
 
 This function writes all the bytes from begin to end onto the stream. The handler function is called when the write operation completes. Do not (!) call write while another write operation is in progress!
+
 ---
 #### `public inline virtual void write(std::vector< char > const & container,write_callback handler)` 
 
 This function writes the whole container onto the stream.
 
 The handler function is called when the write operation completes. Do not (!) call write while another write operation is in progress!
+
 ---
 #### `public inline virtual void write(std::istream & stream,write_callback handler)` 
 
 This function writes the istream onto the tcp stream.
 
 The handler function is called when the write operation completes. Do not (!) call write while another write operation is in progress!
+
 ---
 #### `public inline virtual void write(std::string const & string,write_callback handler)` 
 
 This function writes the string onto the tcp stream.
 
 The handler function is called when the write operation completes. Do not (!) call write while another write operation is in progress!
+
 ---
 #### `public inline virtual void set_read_callback(read_callback const & new_read_callback)` 
 
 Sets the read callback, which is called when a read operation finishes.
+
 
 
 ---
@@ -110,6 +121,7 @@ Sets the read callback, which is called when a read operation finishes.
 Read more bytes into the buffer.
 
 This will overwrite the buffer.
+
 ---
 #### `public inline virtual std::size_t ready_count() const` 
 
@@ -117,6 +129,7 @@ Returns the amount of bytes that remain in the read buffer.
 
 #### Returns
 A number of bytes that can be taken from the buffer.
+
 ---
 #### `public inline virtual buffer_iterator begin() const` 
 
@@ -124,6 +137,7 @@ Returns the beginning of the read buffer.
 
 #### Returns
 An iterator to the read buffer.
+
 ---
 #### `public inline virtual buffer_iterator end() const` 
 
@@ -131,22 +145,26 @@ Returns the end of the read buffer.
 
 #### Returns
 An iterator to the read buffer.
+
 ---
 #### `public inline virtual std::vector< char > & get_read_buffer()` 
 
 Returns the read buffer.
 
 Used in [request_handler](class-request_handler) class.
+
 ---
 #### `public inline virtual `[`tcp_server_interface`](class-tcp_server_interface)` * get_parent()` 
 
 Returns the tcp server behind this tcp connection.
 
 Do not abuse.
+
 ---
 #### `public inline virtual boost::asio::ip::tcp::socket::lowest_layer_type * get_socket()` 
 
 Return the associated socket.
+
 
 
 ---
@@ -156,6 +174,7 @@ Returns the remote host address.
 
 #### Returns
 empty string on fail, or address on success.
+
 ---
 #### `public inline virtual unsigned short get_remote_port() const` 
 
@@ -163,8 +182,10 @@ Returns the remote host port.
 
 #### Returns
 0 on failure, or any other number that is the port (on success).
+
 ---
 #### `protected `[`tcp_server_interface`](class-tcp_server_interface)` * parent_` 
+
 
 
 
@@ -175,8 +196,10 @@ Returns the remote host port.
 
 
 
+
 ---
 #### `protected std::vector< char > buffer_` 
+
 
 
 
@@ -187,8 +210,10 @@ Returns the remote host port.
 
 
 
+
 ---
 #### `protected read_callback read_callback_inst_` 
+
 
 
 
@@ -199,14 +224,17 @@ Returns the remote host port.
 
 
 
+
 ---
 #### `protected boost::asio::deadline_timer read_timeout_timer_` 
 
 
 
 
+
 ---
 #### `protected std::atomic_bool closed_` 
+
 
 
 

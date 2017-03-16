@@ -15,14 +15,17 @@
 
 ## Members
 
+
 ---
 #### `public std::string serialize()` 
 
 
 
 
+
 ---
 #### `public void deserialize(std::string const & data)` 
+
 
 
 

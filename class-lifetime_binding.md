@@ -20,8 +20,10 @@
 
 ## Members
 
+
 ---
 #### `public  lifetime_binding(`[`request_handler`](class-request_handler)` * req,`[`response_handler`](class-response_handler)` * res)` 
+
 
 
 
@@ -32,8 +34,10 @@
 
 
 
+
 ---
 #### `public  lifetime_binding(`[`lifetime_binding`](class-lifetime_binding)` const &) = delete` 
+
 
 
 
@@ -44,8 +48,10 @@
 
 
 
+
 ---
 #### `public `[`lifetime_binding`](class-lifetime_binding)` & operator=(`[`lifetime_binding`](class-lifetime_binding)` &&) = delete` 
+
 
 
 
@@ -56,8 +62,10 @@
 
 
 
+
 ---
 #### `public `[`request_handler`](class-request_handler)` & get_request_handler()` 
+
 
 
 

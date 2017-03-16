@@ -19,8 +19,10 @@
 
 ## Members
 
+
 ---
 #### `public  session_manager(std::unique_ptr< `[`session_storage_interface`](class-session_storage_interface)` > session_storage)` 
+
 
 
 
@@ -31,8 +33,10 @@
 
 
 
+
 ---
 #### `public template<typename SessionT>`  <br/>`inline SessionT make_session()` 
+
 
 
 
@@ -43,14 +47,17 @@
 
 
 
+
 ---
 #### `public template<typename SessionT>`  <br/>`inline void save_session(boost::optional< SessionT > const & session)` 
 
 
 
 
+
 ---
 #### `public template<typename SessionT>`  <br/>`inline void terminate_session(SessionT const & session)` 
+
 
 
 

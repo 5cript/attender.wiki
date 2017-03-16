@@ -17,8 +17,10 @@
 
 ## Members
 
+
 ---
 #### `public virtual  ~tcp_server_interface() = default` 
+
 
 
 
@@ -29,14 +31,17 @@
 
 
 
+
 ---
 #### `public void stop()` 
 
 
 
 
+
 ---
 #### `public `[`settings`](class-settings)` get_settings() const` 
+
 
 
 

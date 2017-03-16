@@ -14,8 +14,10 @@
 
 ## Members
 
+
 ---
 #### `public inline  tcp_stream_device(`[`tcp_connection_interface`](class-tcp_connection_interface)` * connection)` 
+
 
 
 

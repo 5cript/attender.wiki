@@ -14,8 +14,10 @@
 
 ## Members
 
+
 ---
 #### `public boost::asio::ssl::context * get_ssl_context()` 
+
 
 
 

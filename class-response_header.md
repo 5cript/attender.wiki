@@ -32,8 +32,10 @@
 
 ## Members
 
+
 ---
 #### `public  response_header()` 
+
 
 
 
@@ -44,8 +46,10 @@
 
 
 
+
 ---
 #### `public  response_header(`[`response_header`](class-response_header)` &&) = default` 
+
 
 
 
@@ -56,8 +60,10 @@
 
 
 
+
 ---
 #### `public `[`response_header`](class-response_header)` & operator=(`[`response_header`](class-response_header)` &&) = default` 
+
 
 
 
@@ -68,8 +74,10 @@
 
 
 
+
 ---
 #### `public void set_protocol(std::string const & protocol)` 
+
 
 
 
@@ -80,8 +88,10 @@
 
 
 
+
 ---
 #### `public void set_code(int code)` 
+
 
 
 
@@ -92,8 +102,10 @@
 
 
 
+
 ---
 #### `public void set_field(std::string const & field,std::string const & value)` 
+
 
 
 
@@ -104,8 +116,10 @@
 
 
 
+
 ---
 #### `public void set_cookie(`[`cookie`](class-cookie)` const & cookie)` 
+
 
 
 
@@ -116,8 +130,10 @@
 
 
 
+
 ---
 #### `public std::string get_version() const` 
+
 
 
 
@@ -128,8 +144,10 @@
 
 
 
+
 ---
 #### `public std::string get_message() const` 
+
 
 
 
@@ -140,8 +158,10 @@
 
 
 
+
 ---
 #### `public bool has_field(std::string const & key) const` 
+
 
 
 

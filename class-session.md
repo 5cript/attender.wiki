@@ -14,8 +14,10 @@
 
 ## Members
 
+
 ---
 #### `public  session(std::string id)` 
+
 
 
 

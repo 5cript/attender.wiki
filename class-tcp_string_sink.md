@@ -19,14 +19,17 @@ class tcp_string_sink
 
 ## Members
 
+
 ---
 #### `public  explicit tcp_string_sink(std::string * sink)` 
 
 
 
 
+
 ---
 #### `public uint64_t write(const char * data,std::size_t size)` 
+
 
 
 

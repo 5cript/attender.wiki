@@ -19,14 +19,17 @@ class tcp_secure_server
 
 ## Members
 
+
 ---
 #### `public  tcp_secure_server(asio::io_service * service,std::unique_ptr< `[`ssl_context_interface`](class-ssl_context_interface)` > context,error_callback on_error,`[`settings`](class-settings)` setting)` 
 
 
 
 
+
 ---
 #### `public  ~tcp_secure_server() = default` 
+
 
 
 

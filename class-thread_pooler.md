@@ -20,8 +20,10 @@ class thread_pooler
 
 ## Members
 
+
 ---
 #### `public  thread_pooler(asio::io_service * context,std::size_t thread_count)` 
+
 
 
 
@@ -32,12 +34,14 @@ class thread_pooler
 
 
 
+
 ---
 #### `protected virtual void setup_impl()` 
 
 Setups the [async_model](class-async_model).
 
 Must be overridden by the deriving class. The subclass can decide to call this by default on construction. There may be instances however, where setup on construction is undesirable, or impossible.
+
 ---
 #### `protected virtual void teardown_impl()` 
 

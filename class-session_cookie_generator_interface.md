@@ -15,16 +15,19 @@
 
 ## Members
 
+
 ---
 #### `public `[`cookie`](class-cookie)` create_session_cookie() const` 
 
 Crates a cookie using the implemented functions of the NVI.
 
 
+
 ---
 #### `public std::string create_set_cookie_string() const` 
 
 Crates a cookie using the implemented functions of the NVI and directly converts it into a string.
+
 
 
 ---

@@ -19,8 +19,10 @@
 
 ## Members
 
+
 ---
 #### `public inline  callback_wrapper()` 
+
 
 
 
@@ -31,10 +33,12 @@
 Sets a continuation function.
 
 
+
 ---
 #### `public template<typename FunctionT>`  <br/>`inline `[`callback_wrapper`](class-callback_wrapper)` & then(FunctionT && f)` 
 
 Sets a continuation function.
+
 
 
 ---
@@ -43,10 +47,12 @@ Sets a continuation function.
 Sets an error callback.
 
 
+
 ---
 #### `public template<typename FunctionT>`  <br/>`inline `[`callback_wrapper`](class-callback_wrapper)` & except(FunctionT && f)` 
 
 Sets an error callback.
+
 
 
 ---
@@ -55,6 +61,7 @@ Sets an error callback.
 Fullfill the "promise-like" callback wrapper.
 
 Will either call func_ or set a flag, that then calls the function immediately.
+
 ---
 #### `public inline void error(boost::system::error_code const & ec)` 
 

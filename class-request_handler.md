@@ -29,14 +29,17 @@
 
 ## Members
 
+
 ---
 #### `public  explicit request_handler(`[`tcp_connection_interface`](class-tcp_connection_interface)` * connection) noexcept` 
 
 
 
 
+
 ---
 #### `public  ~request_handler()` 
+
 
 
 
@@ -48,6 +51,7 @@ Returns the request header.
 
 #### Returns
 A http request header.
+
 ---
 #### `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::ostream & stream,uint64_t max)` 
 
@@ -63,6 +67,7 @@ Do not start multiple read operations at the same time! This will crash you!
 
 
 * `max` The maximum amount of bytes to read. If max = 0, there is no limit.
+
 ---
 #### `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::string & str,uint64_t max)` 
 
@@ -78,10 +83,12 @@ Do not start multiple read operations at the same time! This will crash you!
 
 
 * `max` The maximum amount of bytes to read. If max = 0, there is no limit.
+
 ---
 #### `public uint64_t get_read_amount() const` 
 
 Returns the amount of total bytes read in the last read call that was issued.
+
 
 
 ---
@@ -94,6 +101,7 @@ When the trust proxy setting does not evaluate to false, this property will inst
 
 #### Returns
 Returns host name from header.
+
 ---
 #### `public std::string ip() const` 
 
@@ -104,6 +112,7 @@ This ip is taken from the system.
 
 #### Returns
 remote ip.
+
 ---
 #### `public std::string method() const` 
 
@@ -111,6 +120,7 @@ Returns a string corresponding to the HTTP method of the request: GET, POST, PUT
 
 #### Returns
 request method / verb.
+
 ---
 #### `public std::string url() const` 
 
@@ -118,6 +128,7 @@ Returns the original request url.
 
 #### Returns
 request url.
+
 ---
 #### `public std::string param(std::string const & key) const` 
 
@@ -135,6 +146,7 @@ e.g.: /api/:param1/:param2, :param1 and :param2 are the parameters.
 
 #### Returns
 Returns the path part that contains the key.
+
 ---
 #### `public std::string path() const` 
 
@@ -142,22 +154,26 @@ Contains the path part of the request URL.
 
 #### Returns
 Returns a path, such as /api/path
+
 ---
 #### `public std::string protocol() const` 
 
 Returns the underlying protocol.
 
 Will allways be 'http', unless TLS is used, in which case it will be 'https'
+
 ---
 #### `public boost::optional< std::string > query(std::string const & key) const` 
 
 Retrieves a query value for a given key.
 
 
+
 ---
 #### `public bool secure() const` 
 
 Will return whether this is an encrypted connection or not.
+
 
 
 ---
@@ -177,6 +193,7 @@ e.g.: get_header_field("Host") -> "localhost".
 
 #### Returns
 The Header fields value or boost::none.
+
 ---
 #### `public boost::optional< std::string > get_cookie_value(std::string const & name) const` 
 

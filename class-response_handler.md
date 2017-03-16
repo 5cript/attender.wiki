@@ -30,14 +30,17 @@
 
 ## Members
 
+
 ---
 #### `public  explicit response_handler(`[`tcp_connection_interface`](class-tcp_connection_interface)` * connection) noexcept` 
 
 
 
 
+
 ---
 #### `public  ~response_handler()` 
+
 
 
 
@@ -62,6 +65,7 @@ If the header is not already set, it creates the header with the specified value
 
 #### Returns
 *this for chaining.
+
 ---
 #### `public `[`response_handler`](class-response_handler)` & set(std::string const & field,std::string const & value)` 
 
@@ -79,6 +83,7 @@ Sets the response�s HTTP header field to value.
 
 #### Returns
 *this for chaining.
+
 ---
 #### `public `[`response_handler`](class-response_handler)` & status(int code)` 
 
@@ -93,6 +98,7 @@ Sets the response code.
 
 #### Returns
 *this for chaining.
+
 ---
 #### `public `[`response_handler`](class-response_handler)` & type(std::string const & mime)` 
 
@@ -110,6 +116,7 @@ If the string contains a slash, it will just take the parameter "mime" as the ty
 
 #### Returns
 *this for chaining.
+
 ---
 #### `public void send(std::string const & body)` 
 
@@ -122,6 +129,7 @@ Content-Length will automatically be set, if not previously defined. Content-Typ
 
 #### Parameters
 * `body` A body to send.
+
 ---
 #### `public void send(std::vector< char > const & body)` 
 
@@ -134,6 +142,7 @@ Content-Length will automatically be set, if not previously defined. Content-Typ
 
 #### Parameters
 * `body` A body to send.
+
 ---
 #### `public void send(std::istream & body,std::function< void()> on_finish)` 
 
@@ -149,6 +158,7 @@ Content-Length will automatically be set, if not previously defined.
 
 
 * `on_finish` A callback function, that is called after the send operation finished.
+
 ---
 #### `public void send_file(std::string const & fileName)` 
 
@@ -161,6 +171,7 @@ Content-Length will automatically be set, if not previously defined. Content-Typ
 
 #### Parameters
 * `fileName` A file to open in binary read mode and send.
+
 ---
 #### `public void send_status(int code)` 
 
@@ -173,6 +184,7 @@ Content-Length will automatically be set, if not previously defined. Content-Typ
 
 #### Parameters
 * `code` A response code 1xx, 2xx, 3xx, 4xx or 5xx
+
 ---
 #### `public `[`response_handler`](class-response_handler)` & location(std::string const & where)` 
 
@@ -180,6 +192,7 @@ Sets the location http header value to the specified path value.
 
 #### Parameters
 * `where` The location to be set in the location header.
+
 ---
 #### `public `[`response_handler`](class-response_handler)` & links(std::map< std::string, std::string > const & links)` 
 
@@ -187,6 +200,7 @@ Sets the HTTP Link response header entry.
 
 #### Parameters
 * `links` a map that maps rel (see documentation of Link header entry) to an url.
+
 ---
 #### `public `[`response_handler`](class-response_handler)` & redirect(std::string const & where,int code)` 
 
@@ -200,6 +214,7 @@ This only sets the code and "Location" header field. This still has to be comple
 
 
 * `code` A response code to send. Defaults to 302.
+
 ---
 #### `public void end()` 
 
@@ -208,16 +223,19 @@ Ends the response process.
 Use to quickly end the response without any data. If you need to respond with data, instead use methods such as send and json. As this function completes the response, chaining will no longer be possible.
 
 Do not call this function or any for that matter, after an exception was thrown or the request got finalized by a previous end call. The call to end invalidates all functions on [request_handler](class-request_handler), [response_handler](class-response_handler) and the [tcp_connection](class-tcp_connection) itself.
+
 ---
 #### `public `[`tcp_connection_interface`](class-tcp_connection_interface)` * get_connection()` 
 
 Do NOT use this function! Returns a handle to the underlying connection.
 
 
+
 ---
 #### `public void send_header(write_callback continuation)` 
 
 Do NOT use this function! Will send the header and set the "headerSent_" flag.
+
 
 
 ---

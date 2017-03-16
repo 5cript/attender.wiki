@@ -23,8 +23,10 @@ It only supports PEM format keys, not ASN1, even though boost does.
 
 ## Members
 
+
 ---
 #### `public  ssl_example_context(std::string const & private_key_file,std::string const & certificate_file,std::string passphrase)` 
+
 
 
 
@@ -35,14 +37,17 @@ It only supports PEM format keys, not ASN1, even though boost does.
 
 
 
+
 ---
 #### `public  ssl_example_context(std::string const & private_key_file,std::string const & certificate_file)` 
 
 
 
 
+
 ---
 #### `public  ~ssl_example_context() = default` 
+
 
 
 

@@ -20,8 +20,10 @@ class tcp_secure_connection
 
 ## Members
 
+
 ---
 #### `public  explicit tcp_secure_connection(`[`tcp_server_interface`](class-tcp_server_interface)` * parent,ssl_socket_type * socket)` 
+
 
 
 
@@ -32,8 +34,10 @@ class tcp_secure_connection
 
 
 
+
 ---
 #### `public virtual void shutdown()` 
+
 
 
 

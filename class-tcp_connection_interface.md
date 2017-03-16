@@ -31,8 +31,10 @@
 
 ## Members
 
+
 ---
 #### `public void start()` 
+
 
 
 
@@ -43,8 +45,10 @@
 
 
 
+
 ---
 #### `public void shutdown()` 
+
 
 
 
@@ -55,8 +59,10 @@
 
 
 
+
 ---
 #### `public void write(std::istream & stream,write_callback handler)` 
+
 
 
 
@@ -67,8 +73,10 @@
 
 
 
+
 ---
 #### `public void write(std::vector< char > const & container,write_callback handler)` 
+
 
 
 
@@ -79,8 +87,10 @@
 
 
 
+
 ---
 #### `public buffer_iterator begin() const` 
+
 
 
 
@@ -91,8 +101,10 @@
 
 
 
+
 ---
 #### `public std::vector< char > & get_read_buffer()` 
+
 
 
 
@@ -103,8 +115,10 @@
 
 
 
+
 ---
 #### `public unsigned short get_remote_port() const` 
+
 
 
 
@@ -115,8 +129,10 @@
 
 
 
+
 ---
 #### `public void set_read_callback(read_callback const & new_read_callback)` 
+
 
 
 
@@ -127,14 +143,17 @@
 
 
 
+
 ---
 #### `public virtual  ~tcp_connection_interface() = default` 
 
 
 
 
+
 ---
 #### `public `[`response_handler`](class-response_handler)` & get_response_handler()` 
+
 
 
 

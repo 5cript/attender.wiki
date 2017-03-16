@@ -40,6 +40,7 @@ class tcp_basic_server
 
 ## Members
 
+
 ---
 #### `public  tcp_basic_server(asio::io_service * service,error_callback on_error,`[`settings`](class-settings)` setting)` 
 
@@ -59,10 +60,12 @@ Creates a [tcp_basic_server](class-tcp_basic_server).
 
 
 **See also**: [attender::settings](class-attender::settings)
+
 ---
 #### `public  ~tcp_basic_server()` 
 
 Destructor.
+
 
 
 ---
@@ -75,16 +78,19 @@ Starts the server on the port (0-65536 or "http", abides boost asio behaviour) o
 
 
 * `host` The target interface. "0.0.0.0" is the default value meaning, that it shall bind on any interface.
+
 ---
 #### `public virtual void stop()` 
 
 Stops the server and terminates all connections.
 
 What happens to connections amidst transactions is undefined. Operations will be aborted and streams closed.
+
 ---
 #### `public virtual `[`settings`](class-settings)` get_settings() const` 
 
 Returns a copy of the server settings.
+
 
 
 ---
@@ -97,6 +103,7 @@ Will add a routing for get requests.
 
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
+
 ---
 #### `public void put(std::string const & path_template,connected_callback const & on_connect)` 
 
@@ -107,6 +114,7 @@ Will add a routing for put requests.
 
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
+
 ---
 #### `public void post(std::string const & path_template,connected_callback const & on_connect)` 
 
@@ -117,6 +125,7 @@ Will add a routing for post requests.
 
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
+
 ---
 #### `public void head(std::string const & path_template,connected_callback const & on_connect)` 
 
@@ -127,6 +136,7 @@ Will add a routing for head requests.
 
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
+
 ---
 #### `public void delete_(std::string const & path_template,connected_callback const & on_connect)` 
 
@@ -137,6 +147,7 @@ Will add a routing for delete_ requests.
 
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
+
 ---
 #### `public void options(std::string const & path_template,connected_callback const & on_connect)` 
 
@@ -147,6 +158,7 @@ Will add a routing for options requests.
 
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
+
 ---
 #### `public void connect(std::string const & path_template,connected_callback const & on_connect)` 
 
@@ -157,6 +169,7 @@ Will add a routing for connect requests.
 
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
+
 ---
 #### `public void route(std::string const & route_name,std::string const & path_template,connected_callback const & on_connect)` 
 
@@ -167,6 +180,7 @@ Will add a routing for a custom requests method string (they cannot contain spac
 
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
+
 ---
 #### `public virtual `[`connection_manager`](class-connection_manager)` * get_connections()` 
 
@@ -177,6 +191,7 @@ It holds all active connections.
 
 #### Returns
 Returns a pointer to the [connection_manager](class-connection_manager).
+
 ---
 #### `public void mount(std::string const & root_path,std::string const & path_template,mount_callback const & on_connect,mount_option_set const & supported_methods)` 
 
@@ -199,8 +214,10 @@ All requests will be jailed to the path, but include subdirectories, except if d
 
 
 * `on_connect` A handler called before executing operations. The handler may return false, if e.g. dubious / unauthorized.
+
 ---
 #### `protected asio::io_service * service_` 
+
 
 
 
@@ -211,8 +228,10 @@ All requests will be jailed to the path, but include subdirectories, except if d
 
 
 
+
 ---
 #### `protected boost::asio::ip::tcp::endpoint local_endpoint_` 
+
 
 
 
@@ -223,8 +242,10 @@ All requests will be jailed to the path, but include subdirectories, except if d
 
 
 
+
 ---
 #### `protected `[`request_router`](class-request_router)` router_` 
+
 
 
 
@@ -235,14 +256,17 @@ All requests will be jailed to the path, but include subdirectories, except if d
 
 
 
+
 ---
 #### `protected error_callback on_error_` 
 
 
 
 
+
 ---
 #### `protected missing_handler_callback on_missing_handler_` 
+
 
 
 
