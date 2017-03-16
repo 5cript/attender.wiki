@@ -66,7 +66,7 @@ Get a session from the storage.
 
 
 
-#### Returns: Returns whether the session exists or not.
+**Returns**: Returns whether the session exists or not.
 
 ---
 #### `public inline virtual bool set_session(std::string const & id,`[`session`](class-session)` const & session)` 
@@ -83,4 +83,4 @@ Get a session from the storage.
 
 
 
-#### Returns: Returns whether the session exists or not.
+**Returns**: Returns whether the session exists or not.

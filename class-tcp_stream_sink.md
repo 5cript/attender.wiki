@@ -42,7 +42,7 @@ class tcp_stream_sink
 
 
 
-#### Returns: Returns the actual amount of bytes written to the sink.
+**Returns**: Returns the actual amount of bytes written to the sink.
 
 ---
 #### `public virtual uint64_t write(std::vector< char > const & buffer,uint64_t amount)` 
@@ -59,4 +59,4 @@ class tcp_stream_sink
 
 
 
-#### Returns: Returns the actual amount of bytes written to the sink.
+**Returns**: Returns the actual amount of bytes written to the sink.

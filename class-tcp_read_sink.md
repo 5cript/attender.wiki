@@ -49,7 +49,7 @@
 
 
 
-#### Returns: Returns the actual amount of bytes written to the sink.
+**Returns**: Returns the actual amount of bytes written to the sink.
 
 ---
 #### `public uint64_t write(std::vector< char > const & buffer,uint64_t amount)` 
@@ -66,14 +66,14 @@
 
 
 
-#### Returns: Returns the actual amount of bytes written to the sink.
+**Returns**: Returns the actual amount of bytes written to the sink.
 
 ---
 #### `public uint64_t get_total_bytes_written() const` 
 
 
 
-#### Returns: Returns the total amount of bytes that were written using this particular sink instance.
+**Returns**: Returns the total amount of bytes that were written using this particular sink instance.
 
 ---
 #### `protected uint64_t written_bytes_` 
