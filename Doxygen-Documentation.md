@@ -91,48 +91,56 @@
 
 ## Members
 
+---
 #### `public virtual  ~async_model() = default` 
 
 Every model has to be tore down on destruction.
 
 
 
+---
 #### `public  async_model() = default` 
 
 
 
 
 
+---
 #### `public  async_model(`[`async_model`](#class-async_model)` const &) = delete` 
 
 
 
 
 
+---
 #### `public `[`async_model`](#class-async_model)` & operator=(`[`async_model`](#class-async_model)` const &) = delete` 
 
 
 
 
 
+---
 #### `public void setup()` 
 
 
 
 
 
+---
 #### `public void teardown()` 
 
 
 
 
 
+---
 #### `protected void setup_impl()` 
 
 Setups the [async_model](#class-async_model).
 
 Must be overridden by the deriving class. The subclass can decide to call this by default on construction. There may be instances however, where setup on construction is undesirable, or impossible.
 
+---
 #### `protected void teardown_impl()` 
 
 Tears down the internals.
@@ -162,42 +170,49 @@ Tears down the internals.
 
 ## Members
 
+---
 #### `public inline  callback_wrapper()` 
 
 
 
 
 
+---
 #### `public template<typename FunctionT>`  <br/>`inline `[`callback_wrapper`](#class-callback_wrapper)` & then(FunctionT const & f)` 
 
 Sets a continuation function.
 
 
 
+---
 #### `public template<typename FunctionT>`  <br/>`inline `[`callback_wrapper`](#class-callback_wrapper)` & then(FunctionT && f)` 
 
 Sets a continuation function.
 
 
 
+---
 #### `public template<typename FunctionT>`  <br/>`inline `[`callback_wrapper`](#class-callback_wrapper)` & except(FunctionT const & f)` 
 
 Sets an error callback.
 
 
 
+---
 #### `public template<typename FunctionT>`  <br/>`inline `[`callback_wrapper`](#class-callback_wrapper)` & except(FunctionT && f)` 
 
 Sets an error callback.
 
 
 
+---
 #### `public inline void fullfill()` 
 
 Fullfill the "promise-like" callback wrapper.
 
 Will either call func_ or set a flag, that then calls the function immediately.
 
+---
 #### `public inline void error(boost::system::error_code const & ec)` 
 
 Same as fullfill, but instead of calling the continuation function, it will call the error handler function with the ec.
@@ -225,30 +240,35 @@ Same as fullfill, but instead of calling the continuation function, it will call
 
 ## Members
 
+---
 #### `public  ~connection_manager()` 
 
 
 
 
 
+---
 #### `public template<typename T,typename SocketT>`  <br/>`inline `[`tcp_connection_interface`](#class-tcp_connection_interface)` * create(`[`tcp_server_interface`](#class-tcp_server_interface)` * server,SocketT * socket)` 
 
 
 
 
 
+---
 #### `public template<typename T,typename SocketT>`  <br/>`inline `[`tcp_connection_interface`](#class-tcp_connection_interface)` * create(`[`tcp_server_interface`](#class-tcp_server_interface)` * server,SocketT && socket)` 
 
 
 
 
 
+---
 #### `public void clear()` 
 
 
 
 
 
+---
 #### `public void remove(`[`tcp_connection_interface`](#class-tcp_connection_interface)` * connection)` 
 
 
@@ -290,42 +310,49 @@ Same as fullfill, but instead of calling the continuation function, it will call
 
 ## Members
 
+---
 #### `public  explicit cookie()` 
 
 Creates a fresh session cookie.
 
 
 
+---
 #### `public  explicit cookie(std::string const & name,std::string const & value)` 
 
 Create a cookie, setting only name and value.
 
 
 
+---
 #### `public `[`cookie`](#class-cookie)` & set_name(std::string const & name)` 
 
 Set cookie name.
 
 
 
+---
 #### `public `[`cookie`](#class-cookie)` & set_value(std::string const & value)` 
 
 Set cookie value.
 
 
 
+---
 #### `public `[`cookie`](#class-cookie)` & set_expiry(`[`date`](#class-date)` const & expires)` 
 
 Set cookie expiration date.
 
 
 
+---
 #### `public `[`cookie`](#class-cookie)` & make_session_cookie()` 
 
 Removes the expiration date.
 
 All cookies are session cookies after creation, so no need to call this for fresh cookies.
 
+---
 #### `public `[`cookie`](#class-cookie)` & set_secure(bool secure)` 
 
 Set whether or not the cookie shall be a secure cookie.
@@ -333,6 +360,7 @@ Set whether or not the cookie shall be a secure cookie.
 #### Parameters
 * `secure` The cookie will only be used over HTTPS if true.
 
+---
 #### `public `[`cookie`](#class-cookie)` & set_http_only(bool http_only)` 
 
 Set whether or not, the cookie shall be accessible by scripting languages.
@@ -343,66 +371,77 @@ This feature implemented by some browsers reduces XSS vulnerability.
 #### Parameters
 * `http_only` The cookie will not be accessible by JavaScript etc when true.
 
+---
 #### `public `[`cookie`](#class-cookie)` & set_domain(std::string const & domain)` 
 
 Set the Domain attribute of the cookie.
 
 
 
+---
 #### `public `[`cookie`](#class-cookie)` & set_path(std::string const & path)` 
 
 Set the path on which the cookie shall be accessible from.
 
 
 
+---
 #### `public `[`cookie`](#class-cookie)` & set_max_age(uint64_t age)` 
 
 Set the path on which the cookie shall be accessible from.
 
 
 
+---
 #### `public std::string get_name() const` 
 
 Returns the cookie name.
 
 
 
+---
 #### `public std::string get_value() const` 
 
 Returns the cookie value.
 
 
 
+---
 #### `public bool is_secure() const` 
 
 Returns whether the cookie is secure or not.
 
 
 
+---
 #### `public bool is_http_only() const` 
 
 Returns whether the cookie is "HttpOnly" or not.
 
 
 
+---
 #### `public std::string get_path() const` 
 
 Returns the path attribution.
 
 
 
+---
 #### `public std::string get_domain() const` 
 
 Returns the domain attribution.
 
 
 
+---
 #### `public uint64_t get_max_age() const` 
 
 Get the maximum age of the cookie.
 
 
 
+---
 #### `public std::string to_set_cookie_string() const` 
 
 Creates a set cookie string.
@@ -429,24 +468,28 @@ Creates a set cookie string.
 
 ## Members
 
+---
 #### `public  date(std::chrono::system_clock::time_point time_point)` 
 
 Creates a time date object from a specific time point.
 
 
 
+---
 #### `public  date()` 
 
 Creates a time date object from "system_clock::now".
 
 
 
+---
 #### `public std::chrono::system_clock::time_point & get_time_point()` 
 
 Returns a reference to the contained time point.
 
 Meant to be modified using STL means and ways. No need to reimplement the stuff here.
 
+---
 #### `public std::string to_gmt_string() const` 
 
 Converts the contained time point to a time format representation specified in RFC 2616 Section 3.3.1.
@@ -477,48 +520,56 @@ Converts the contained time point to a time format representation specified in R
 
 ## Members
 
+---
 #### `public  lifetime_binding(`[`request_handler`](#class-request_handler)` * req,`[`response_handler`](#class-response_handler)` * res)` 
 
 
 
 
 
+---
 #### `public  ~lifetime_binding()` 
 
 
 
 
 
+---
 #### `public  lifetime_binding(`[`lifetime_binding`](#class-lifetime_binding)` const &) = delete` 
 
 
 
 
 
+---
 #### `public `[`lifetime_binding`](#class-lifetime_binding)` & operator=(`[`lifetime_binding`](#class-lifetime_binding)` const &) = delete` 
 
 
 
 
 
+---
 #### `public `[`lifetime_binding`](#class-lifetime_binding)` & operator=(`[`lifetime_binding`](#class-lifetime_binding)` &&) = delete` 
 
 
 
 
 
+---
 #### `public  lifetime_binding(`[`lifetime_binding`](#class-lifetime_binding)` &&) = delete` 
 
 
 
 
 
+---
 #### `public `[`request_handler`](#class-request_handler)` & get_request_handler()` 
 
 
 
 
 
+---
 #### `public `[`response_handler`](#class-response_handler)` & get_response_handler()` 
 
 
@@ -545,24 +596,28 @@ Converts the contained time point to a time format representation specified in R
 
 ## Members
 
+---
 #### `public inline constexpr managed_io_context()` 
 
 
 
 
 
+---
 #### `public inline constexpr asio::io_service * get_io_service() noexcept` 
 
 Returns the encapsulated io_service, for use.
 
 The [managed_io_context](#class-managed_io_context) does not get transferred to anything else ever, its just there to combine the io_service with some work / workers. As boost::asio supports thread pools, coroutines, etc.
 
+---
 #### `public  managed_io_context(const `[`managed_io_context`](#class-managed_io_context)` &) = delete` 
 
 
 
 
 
+---
 #### `public `[`managed_io_context`](#class-managed_io_context)` & operator=(const `[`managed_io_context`](#class-managed_io_context)` &) = delete` 
 
 
@@ -595,30 +650,35 @@ class memory_session_storage
 
 ## Members
 
+---
 #### `public inline virtual void clear()` 
 
 Clears all sessions from the storage.
 
 
 
+---
 #### `public inline virtual uint64_t size()` 
 
 Returns the amount of session in the session storage.
 
 > Imlementation might be slow! Do not abuse.
 
+---
 #### `public inline virtual std::string create_session()` 
 
 Create a session and return the id.
 
 DO NOT USE AUTOINCREMENT IDs.
 
+---
 #### `public inline virtual void delete_session(std::string const & id)` 
 
 Used to kill a specific session.
 
 
 
+---
 #### `public inline virtual bool get_session(std::string const & id,`[`session`](#class-session)` & session)` 
 
 Get a session from the storage.
@@ -636,6 +696,7 @@ Get a session from the storage.
 #### Returns
 Returns whether the session exists or not.
 
+---
 #### `public inline virtual bool set_session(std::string const & id,`[`session`](#class-session)` const & session)` 
 
 Get a session from the storage.
@@ -673,6 +734,7 @@ Returns whether the session exists or not.
 
 ## Members
 
+---
 #### `public `[`mount_response`](#class-mount_response)` & append(std::string const & field,std::string const & value)` 
 
 Appends the specified value to the HTTP response header field.
@@ -693,6 +755,7 @@ If the header is not already set, it creates the header with the specified value
 #### Returns
 *this for chaining.
 
+---
 #### `public `[`mount_response`](#class-mount_response)` & set(std::string const & field,std::string const & value)` 
 
 Sets the response�s HTTP header field to value.
@@ -710,6 +773,7 @@ Sets the response�s HTTP header field to value.
 #### Returns
 *this for chaining.
 
+---
 #### `public `[`mount_response`](#class-mount_response)` & try_set(std::string const & field,std::string const & value)` 
 
 Sets the response�s HTTP header field to value, if not set.
@@ -727,6 +791,7 @@ Sets the response�s HTTP header field to value, if not set.
 #### Returns
 *this for chaining.
 
+---
 #### `public void to_response(`[`response_handler`](#class-response_handler)` & res) const` 
 
 
@@ -754,30 +819,35 @@ Sets the response�s HTTP header field to value, if not set.
 
 ## Members
 
+---
 #### `public  path_part(std::string const & part)` 
 
 
 
 
 
+---
 #### `public bool is_parameter() const` 
 
 
 
 
 
+---
 #### `public std::string get_template() const` 
 
 
 
 
 
+---
 #### `public std::regex get_pattern() const` 
 
 
 
 
 
+---
 #### `public bool matches(std::string const & str) const` 
 
 
@@ -817,18 +887,21 @@ Sets the response�s HTTP header field to value, if not set.
 
 ## Members
 
+---
 #### `public  explicit request_handler(`[`tcp_connection_interface`](#class-tcp_connection_interface)` * connection) noexcept` 
 
 
 
 
 
+---
 #### `public  ~request_handler()` 
 
 
 
 
 
+---
 #### `public `[`request_header`](#class-request_header)` get_header() const` 
 
 Returns the request header.
@@ -836,6 +909,7 @@ Returns the request header.
 #### Returns
 A http request header.
 
+---
 #### `public `[`callback_wrapper`](#class-callback_wrapper)` & read_body(std::ostream & stream,uint64_t max)` 
 
 Reads tcp-stream contents to the provided sink (in this case an ostream).
@@ -851,6 +925,7 @@ Do not start multiple read operations at the same time! This will crash you!
 
 * `max` The maximum amount of bytes to read. If max = 0, there is no limit.
 
+---
 #### `public `[`callback_wrapper`](#class-callback_wrapper)` & read_body(std::string & str,uint64_t max)` 
 
 Reads tcp-stream contents to the provided sink (in this case a string).
@@ -866,12 +941,14 @@ Do not start multiple read operations at the same time! This will crash you!
 
 * `max` The maximum amount of bytes to read. If max = 0, there is no limit.
 
+---
 #### `public uint64_t get_read_amount() const` 
 
 Returns the amount of total bytes read in the last read call that was issued.
 
 
 
+---
 #### `public std::string hostname() const` 
 
 Contains the hostname derived from the Host HTTP header.
@@ -882,6 +959,7 @@ When the trust proxy setting does not evaluate to false, this property will inst
 #### Returns
 Returns host name from header.
 
+---
 #### `public std::string ip() const` 
 
 Contains the remote IP address of the request.
@@ -892,6 +970,7 @@ This ip is taken from the system.
 #### Returns
 remote ip.
 
+---
 #### `public std::string method() const` 
 
 Returns a string corresponding to the HTTP method of the request: GET, POST, PUT, and so on.
@@ -899,6 +978,7 @@ Returns a string corresponding to the HTTP method of the request: GET, POST, PUT
 #### Returns
 request method / verb.
 
+---
 #### `public std::string url() const` 
 
 Returns the original request url.
@@ -906,6 +986,7 @@ Returns the original request url.
 #### Returns
 request url.
 
+---
 #### `public std::string param(std::string const & key) const` 
 
 Returns parsed path parameters by key.
@@ -923,6 +1004,7 @@ e.g.: /api/:param1/:param2, :param1 and :param2 are the parameters.
 #### Returns
 Returns the path part that contains the key.
 
+---
 #### `public std::string path() const` 
 
 Contains the path part of the request URL.
@@ -930,24 +1012,28 @@ Contains the path part of the request URL.
 #### Returns
 Returns a path, such as /api/path
 
+---
 #### `public std::string protocol() const` 
 
 Returns the underlying protocol.
 
 Will allways be 'http', unless TLS is used, in which case it will be 'https'
 
+---
 #### `public boost::optional< std::string > query(std::string const & key) const` 
 
 Retrieves a query value for a given key.
 
 
 
+---
 #### `public bool secure() const` 
 
 Will return whether this is an encrypted connection or not.
 
 
 
+---
 #### `public boost::optional< std::string > get_header_field(std::string const & key) const` 
 
 Returns a header field from the request header.
@@ -965,6 +1051,7 @@ e.g.: get_header_field("Host") -> "localhost".
 #### Returns
 The Header fields value or boost::none.
 
+---
 #### `public boost::optional< std::string > get_cookie_value(std::string const & name) const` 
 
 Returns a cookie field from the request header.
@@ -1010,90 +1097,105 @@ The cookie value or boost::none.
 
 ## Members
 
+---
 #### `public std::string get_path() const` 
 
 
 
 
 
+---
 #### `public std::string get_method() const` 
 
 
 
 
 
+---
 #### `public std::string get_url() const` 
 
 
 
 
 
+---
 #### `public std::string get_protocol() const` 
 
 
 
 
 
+---
 #### `public std::string get_version() const` 
 
 
 
 
 
+---
 #### `public std::string get_fragment() const` 
 
 
 
 
 
+---
 #### `public boost::optional< std::string > get_field(std::string const & key) const` 
 
 
 
 
 
+---
 #### `public boost::optional< std::string > get_query(std::string const & key) const` 
 
 
 
 
 
+---
 #### `public boost::optional< std::string > get_cookie(std::string const & name) const` 
 
 
 
 
 
+---
 #### `public  request_header() = default` 
 
 
 
 
 
+---
 #### `public  request_header(`[`request_header_intermediate`](#class-request_header_intermediate)` const & intermediate)` 
 
 
 
 
 
+---
 #### `public  request_header(`[`request_header`](#class-request_header)` const &) = default` 
 
 
 
 
 
+---
 #### `public  request_header(`[`request_header`](#class-request_header)` &&) = default` 
 
 
 
 
 
+---
 #### `public `[`request_header`](#class-request_header)` & operator=(`[`request_header`](#class-request_header)` const &) = default` 
 
 
 
 
 
+---
 #### `public `[`request_header`](#class-request_header)` & operator=(`[`request_header`](#class-request_header)` &&) = default` 
 
 
@@ -1124,12 +1226,14 @@ The cookie value or boost::none.
 
 ## Members
 
+---
 #### `public  request_parser()` 
 
 
 
 
 
+---
 #### `public bool feed(`[`tcp_connection_interface`](#class-tcp_connection_interface)` * connection)` 
 
 
@@ -1137,6 +1241,7 @@ The cookie value or boost::none.
 #### Returns
 Returns true if the parser finished parsing the header.
 
+---
 #### `public `[`request_header`](#class-request_header)` get_header() const` 
 
 
@@ -1144,6 +1249,7 @@ Returns true if the parser finished parsing the header.
 #### Returns
 Returns the parsed header.
 
+---
 #### `public bool finished() const` 
 
 
@@ -1151,12 +1257,14 @@ Returns the parsed header.
 #### Returns
 Returns true, if the header end was consumed by the parser.
 
+---
 #### `public std::string & get_buffer()` 
 
 Returns the header buffer.
 
 The parser will consume from the front and upon finishing, this buffer will contain the rest that potentially contains the body.
 
+---
 #### `public std::string read_front(std::size_t length)` 
 
 Returns the first 'length' bytes from the header buffer and remote this from the buffer.
@@ -1171,6 +1279,7 @@ Returns the first 'length' bytes from the header buffer and remote this from the
 #### Returns
 Returns the read string. Warning: this might be smaller than 'length'.
 
+---
 #### `public bool is_buffer_empty() const` 
 
 
@@ -1178,6 +1287,7 @@ Returns the read string. Warning: this might be smaller than 'length'.
 #### Returns
 [get_buffer()](#class-get_buffer()).empty();
 
+---
 #### `public boost::optional< std::string > get_field(std::string const & key) const` 
 
 
@@ -1212,24 +1322,28 @@ Returns the value associated with the key.
 
 ## Members
 
+---
 #### `public void add_route(std::string const & method,std::string const & path_template,connected_callback const & callback)` 
 
 
 
 
 
+---
 #### `public void add_route(`[`route`](#class-route)` const & r)` 
 
 
 
 
 
+---
 #### `public void mount(std::string const & root_path,std::string const & path_template,mount_callback const & callback,mount_option_set const & supported_methods)` 
 
 
 
 
 
+---
 #### `public boost::optional< `[`route`](#class-route)` > find_route(`[`request_header`](#class-request_header)` const & header) const` 
 
 
@@ -1270,18 +1384,21 @@ Returns the value associated with the key.
 
 ## Members
 
+---
 #### `public  explicit response_handler(`[`tcp_connection_interface`](#class-tcp_connection_interface)` * connection) noexcept` 
 
 
 
 
 
+---
 #### `public  ~response_handler()` 
 
 
 
 
 
+---
 #### `public `[`response_handler`](#class-response_handler)` & append(std::string const & field,std::string const & value)` 
 
 Appends the specified value to the HTTP response header field.
@@ -1302,6 +1419,7 @@ If the header is not already set, it creates the header with the specified value
 #### Returns
 *this for chaining.
 
+---
 #### `public `[`response_handler`](#class-response_handler)` & set(std::string const & field,std::string const & value)` 
 
 Sets the response�s HTTP header field to value.
@@ -1319,6 +1437,7 @@ Sets the response�s HTTP header field to value.
 #### Returns
 *this for chaining.
 
+---
 #### `public `[`response_handler`](#class-response_handler)` & status(int code)` 
 
 Sets the response code.
@@ -1333,6 +1452,7 @@ Sets the response code.
 #### Returns
 *this for chaining.
 
+---
 #### `public `[`response_handler`](#class-response_handler)` & type(std::string const & mime)` 
 
 Performs a mime type lookup and sets the Content-Type to the appropriate value.
@@ -1350,6 +1470,7 @@ If the string contains a slash, it will just take the parameter "mime" as the ty
 #### Returns
 *this for chaining.
 
+---
 #### `public void send(std::string const & body)` 
 
 Sends the HTTP response.
@@ -1362,6 +1483,7 @@ Content-Length will automatically be set, if not previously defined. Content-Typ
 #### Parameters
 * `body` A body to send.
 
+---
 #### `public void send(std::vector< char > const & body)` 
 
 Sends the HTTP response.
@@ -1374,6 +1496,7 @@ Content-Length will automatically be set, if not previously defined. Content-Typ
 #### Parameters
 * `body` A body to send.
 
+---
 #### `public void send(std::istream & body,std::function< void()> on_finish)` 
 
 Sends the HTTP response.
@@ -1389,6 +1512,7 @@ Content-Length will automatically be set, if not previously defined.
 
 * `on_finish` A callback function, that is called after the send operation finished.
 
+---
 #### `public void send_file(std::string const & fileName)` 
 
 Sends the HTTP response.
@@ -1401,6 +1525,7 @@ Content-Length will automatically be set, if not previously defined. Content-Typ
 #### Parameters
 * `fileName` A file to open in binary read mode and send.
 
+---
 #### `public void send_status(int code)` 
 
 This function will set the status and send the status message a string in the body.
@@ -1413,6 +1538,7 @@ Content-Length will automatically be set, if not previously defined. Content-Typ
 #### Parameters
 * `code` A response code 1xx, 2xx, 3xx, 4xx or 5xx
 
+---
 #### `public `[`response_handler`](#class-response_handler)` & location(std::string const & where)` 
 
 Sets the location http header value to the specified path value.
@@ -1420,6 +1546,7 @@ Sets the location http header value to the specified path value.
 #### Parameters
 * `where` The location to be set in the location header.
 
+---
 #### `public `[`response_handler`](#class-response_handler)` & links(std::map< std::string, std::string > const & links)` 
 
 Sets the HTTP Link response header entry.
@@ -1427,6 +1554,7 @@ Sets the HTTP Link response header entry.
 #### Parameters
 * `links` a map that maps rel (see documentation of Link header entry) to an url.
 
+---
 #### `public `[`response_handler`](#class-response_handler)` & redirect(std::string const & where,int code)` 
 
 Performs a redirect to a different url or path.
@@ -1440,6 +1568,7 @@ This only sets the code and "Location" header field. This still has to be comple
 
 * `code` A response code to send. Defaults to 302.
 
+---
 #### `public void end()` 
 
 Ends the response process.
@@ -1448,18 +1577,21 @@ Use to quickly end the response without any data. If you need to respond with da
 
 Do not call this function or any for that matter, after an exception was thrown or the request got finalized by a previous end call. The call to end invalidates all functions on [request_handler](#class-request_handler), [response_handler](#class-response_handler) and the [tcp_connection](#class-tcp_connection) itself.
 
+---
 #### `public `[`tcp_connection_interface`](#class-tcp_connection_interface)` * get_connection()` 
 
 Do NOT use this function! Returns a handle to the underlying connection.
 
 
 
+---
 #### `public void send_header(write_callback continuation)` 
 
 Do NOT use this function! Will send the header and set the "headerSent_" flag.
 
 
 
+---
 #### `public void set_cookie(`[`cookie`](#class-cookie)` ck)` 
 
 Will set a cookie.
@@ -1502,120 +1634,140 @@ Will set a cookie.
 
 ## Members
 
+---
 #### `public  response_header()` 
 
 
 
 
 
+---
 #### `public  response_header(`[`response_header`](#class-response_header)` const &) = default` 
 
 
 
 
 
+---
 #### `public  response_header(`[`response_header`](#class-response_header)` &&) = default` 
 
 
 
 
 
+---
 #### `public `[`response_header`](#class-response_header)` & operator=(`[`response_header`](#class-response_header)` const &) = default` 
 
 
 
 
 
+---
 #### `public `[`response_header`](#class-response_header)` & operator=(`[`response_header`](#class-response_header)` &&) = default` 
 
 
 
 
 
+---
 #### `public  ~response_header() = default` 
 
 
 
 
 
+---
 #### `public void set_protocol(std::string const & protocol)` 
 
 
 
 
 
+---
 #### `public void set_version(std::string const & version)` 
 
 
 
 
 
+---
 #### `public void set_code(int code)` 
 
 
 
 
 
+---
 #### `public void set_message(std::string const & message)` 
 
 
 
 
 
+---
 #### `public void set_field(std::string const & field,std::string const & value)` 
 
 
 
 
 
+---
 #### `public void append_field(std::string const & field,std::string const & value)` 
 
 
 
 
 
+---
 #### `public void set_cookie(`[`cookie`](#class-cookie)` const & cookie)` 
 
 
 
 
 
+---
 #### `public std::string get_protocol() const` 
 
 
 
 
 
+---
 #### `public std::string get_version() const` 
 
 
 
 
 
+---
 #### `public int get_code() const` 
 
 
 
 
 
+---
 #### `public std::string get_message() const` 
 
 
 
 
 
+---
 #### `public boost::optional< std::string > get_field(std::string const & key) const` 
 
 
 
 
 
+---
 #### `public bool has_field(std::string const & key) const` 
 
 
 
 
 
+---
 #### `public std::string to_string() const` 
 
 
@@ -1642,24 +1794,28 @@ Will set a cookie.
 
 ## Members
 
+---
 #### `public  route(std::string method,std::string const & path_template,connected_callback const & callback)` 
 
 
 
 
 
+---
 #### `public bool matches(`[`request_header`](#class-request_header)` const & header) const` 
 
 
 
 
 
+---
 #### `public std::unordered_map< std::string, std::string > get_path_parameters(std::string const & path) const` 
 
 
 
 
 
+---
 #### `public connected_callback get_callback() const` 
 
 
@@ -1684,12 +1840,14 @@ Will set a cookie.
 
 ## Members
 
+---
 #### `public  session(std::string id)` 
 
 
 
 
 
+---
 #### `public std::string id() const` 
 
 
@@ -1715,18 +1873,21 @@ Will set a cookie.
 
 ## Members
 
+---
 #### `public `[`cookie`](#class-cookie)` create_session_cookie() const` 
 
 Crates a cookie using the implemented functions of the NVI.
 
 
 
+---
 #### `public std::string create_set_cookie_string() const` 
 
 Crates a cookie using the implemented functions of the NVI and directly converts it into a string.
 
 
 
+---
 #### `public virtual  ~session_cookie_generator_interface() = default` 
 
 
@@ -1752,18 +1913,21 @@ Crates a cookie using the implemented functions of the NVI and directly converts
 
 ## Members
 
+---
 #### `public std::string serialize()` 
 
 
 
 
 
+---
 #### `public void deserialize(std::string const & data)` 
 
 
 
 
 
+---
 #### `public virtual  ~session_data() = default` 
 
 
@@ -1793,42 +1957,49 @@ Crates a cookie using the implemented functions of the NVI and directly converts
 
 ## Members
 
+---
 #### `public  session_manager(std::unique_ptr< `[`session_storage_interface`](#class-session_storage_interface)` > session_storage)` 
 
 
 
 
 
+---
 #### `public template<typename SessionT>`  <br/>`inline session_state load_session(std::string const & session_cookie_name,SessionT & session,`[`request_handler`](#class-request_handler)` * req)` 
 
 
 
 
 
+---
 #### `public template<typename SessionT>`  <br/>`inline SessionT make_session()` 
 
 
 
 
 
+---
 #### `public template<typename SessionT>`  <br/>`inline void save_session(SessionT const & session)` 
 
 
 
 
 
+---
 #### `public template<typename SessionT>`  <br/>`inline void save_session(boost::optional< SessionT > const & session)` 
 
 
 
 
 
+---
 #### `public template<typename SessionT>`  <br/>`inline void terminate_session(SessionT const & session)` 
 
 
 
 
 
+---
 #### `public template<typename SessionT>`  <br/>`inline void terminate_session(boost::optional< SessionT > const & session)` 
 
 
@@ -1858,30 +2029,35 @@ Crates a cookie using the implemented functions of the NVI and directly converts
 
 ## Members
 
+---
 #### `public void clear()` 
 
 Clears all sessions from the storage.
 
 
 
+---
 #### `public uint64_t size()` 
 
 Returns the amount of session in the session storage.
 
 > Imlementation might be slow! Do not abuse.
 
+---
 #### `public std::string create_session()` 
 
 Create a session and return the id.
 
 DO NOT USE AUTOINCREMENT IDs.
 
+---
 #### `public void delete_session(std::string const & id)` 
 
 Used to kill a specific session.
 
 
 
+---
 #### `public bool get_session(std::string const & id,`[`session`](#class-session)` & session)` 
 
 Get a session from the storage.
@@ -1899,6 +2075,7 @@ Get a session from the storage.
 #### Returns
 Returns whether the session exists or not.
 
+---
 #### `public bool set_session(std::string const & id,`[`session`](#class-session)` const & session)` 
 
 Get a session from the storage.
@@ -1916,6 +2093,7 @@ Get a session from the storage.
 #### Returns
 Returns whether the session exists or not.
 
+---
 #### `public virtual  ~session_storage_interface() = default` 
 
 
@@ -1940,12 +2118,14 @@ Returns whether the session exists or not.
 
 ## Members
 
+---
 #### `public boost::asio::ssl::context * get_ssl_context()` 
 
 
 
 
 
+---
 #### `public inline virtual  ~ssl_context_interface()` 
 
 
@@ -1979,30 +2159,35 @@ It only supports PEM format keys, not ASN1, even though boost does.
 
 ## Members
 
+---
 #### `public  ssl_example_context(std::string const & private_key_file,std::string const & certificate_file,std::string passphrase)` 
 
 
 
 
 
+---
 #### `public  ssl_example_context(std::string const & private_key_file,std::string const & certificate_file,password_callback_type passphrase_provider)` 
 
 
 
 
 
+---
 #### `public  ssl_example_context(std::string const & private_key_file,std::string const & certificate_file)` 
 
 
 
 
 
+---
 #### `public  ~ssl_example_context() = default` 
 
 
 
 
 
+---
 #### `public virtual boost::asio::ssl::context * get_ssl_context()` 
 
 
@@ -2053,6 +2238,7 @@ class tcp_basic_server
 
 ## Members
 
+---
 #### `public  tcp_basic_server(asio::io_service * service,error_callback on_error,`[`settings`](#class-settings)` setting)` 
 
 Creates a [tcp_basic_server](#class-tcp_basic_server).
@@ -2072,12 +2258,14 @@ Creates a [tcp_basic_server](#class-tcp_basic_server).
 
 **See also**: [attender::settings](#class-attender::settings)
 
+---
 #### `public  ~tcp_basic_server()` 
 
 Destructor.
 
 
 
+---
 #### `public virtual void start(std::string const & port,std::string const & host)` 
 
 Starts the server on the port (0-65536 or "http", abides boost asio behaviour) on the interface "host".
@@ -2088,18 +2276,21 @@ Starts the server on the port (0-65536 or "http", abides boost asio behaviour) o
 
 * `host` The target interface. "0.0.0.0" is the default value meaning, that it shall bind on any interface.
 
+---
 #### `public virtual void stop()` 
 
 Stops the server and terminates all connections.
 
 What happens to connections amidst transactions is undefined. Operations will be aborted and streams closed.
 
+---
 #### `public virtual `[`settings`](#class-settings)` get_settings() const` 
 
 Returns a copy of the server settings.
 
 
 
+---
 #### `public void get(std::string const & path_template,connected_callback const & on_connect)` 
 
 Will add a routing for get requests.
@@ -2110,6 +2301,7 @@ Will add a routing for get requests.
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
 
+---
 #### `public void put(std::string const & path_template,connected_callback const & on_connect)` 
 
 Will add a routing for put requests.
@@ -2120,6 +2312,7 @@ Will add a routing for put requests.
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
 
+---
 #### `public void post(std::string const & path_template,connected_callback const & on_connect)` 
 
 Will add a routing for post requests.
@@ -2130,6 +2323,7 @@ Will add a routing for post requests.
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
 
+---
 #### `public void head(std::string const & path_template,connected_callback const & on_connect)` 
 
 Will add a routing for head requests.
@@ -2140,6 +2334,7 @@ Will add a routing for head requests.
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
 
+---
 #### `public void delete_(std::string const & path_template,connected_callback const & on_connect)` 
 
 Will add a routing for delete_ requests.
@@ -2150,6 +2345,7 @@ Will add a routing for delete_ requests.
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
 
+---
 #### `public void options(std::string const & path_template,connected_callback const & on_connect)` 
 
 Will add a routing for options requests.
@@ -2160,6 +2356,7 @@ Will add a routing for options requests.
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
 
+---
 #### `public void connect(std::string const & path_template,connected_callback const & on_connect)` 
 
 Will add a routing for connect requests.
@@ -2170,6 +2367,7 @@ Will add a routing for connect requests.
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
 
+---
 #### `public void route(std::string const & route_name,std::string const & path_template,connected_callback const & on_connect)` 
 
 Will add a routing for a custom requests method string (they cannot contain spaces).
@@ -2180,6 +2378,7 @@ Will add a routing for a custom requests method string (they cannot contain spac
 
 * `connect_callback` A callback which gets called upon a request is received, that matches the path_template.
 
+---
 #### `public virtual `[`connection_manager`](#class-connection_manager)` * get_connections()` 
 
 Returns a pointer to the connection manager.
@@ -2190,6 +2389,7 @@ It holds all active connections.
 #### Returns
 Returns a pointer to the [connection_manager](#class-connection_manager).
 
+---
 #### `public void mount(std::string const & root_path,std::string const & path_template,mount_callback const & on_connect,mount_option_set const & supported_methods)` 
 
 mounts a path on the local system, so it can be accessed by http requests.
@@ -2212,54 +2412,63 @@ All requests will be jailed to the path, but include subdirectories, except if d
 
 * `on_connect` A handler called before executing operations. The handler may return false, if e.g. dubious / unauthorized.
 
+---
 #### `protected asio::io_service * service_` 
 
 
 
 
 
+---
 #### `protected boost::asio::ip::tcp::acceptor acceptor_` 
 
 
 
 
 
+---
 #### `protected boost::asio::ip::tcp::endpoint local_endpoint_` 
 
 
 
 
 
+---
 #### `protected `[`connection_manager`](#class-connection_manager)` connections_` 
 
 
 
 
 
+---
 #### `protected `[`request_router`](#class-request_router)` router_` 
 
 
 
 
 
+---
 #### `protected `[`settings`](#class-settings)` settings_` 
 
 
 
 
 
+---
 #### `protected error_callback on_error_` 
 
 
 
 
 
+---
 #### `protected missing_handler_callback on_missing_handler_` 
 
 
 
 
 
+---
 #### `protected void do_accept()` 
 
 
@@ -2289,18 +2498,21 @@ class tcp_connection
 
 ## Members
 
+---
 #### `public  explicit tcp_connection(`[`tcp_server_interface`](#class-tcp_server_interface)` * parent,boost::asio::ip::tcp::socket && socket)` 
 
 
 
 
 
+---
 #### `public  ~tcp_connection() = default` 
 
 
 
 
 
+---
 #### `public virtual void shutdown()` 
 
 
@@ -2355,72 +2567,84 @@ class tcp_connection_base
 
 ## Members
 
+---
 #### `public inline  explicit tcp_connection_base(`[`tcp_server_interface`](#class-tcp_server_interface)` * parent,SocketT * socket)` 
 
 
 
 
 
+---
 #### `public inline  explicit tcp_connection_base(`[`tcp_server_interface`](#class-tcp_server_interface)` * parent,SocketT && socket,SocketT &&)` 
 
 
 
 
 
+---
 #### `public inline  ~tcp_connection_base()` 
 
 
 
 
 
+---
 #### `public inline virtual void start()` 
 
 Starts asynchronous reading.
 
 
 
+---
 #### `public inline virtual void stop()` 
 
 Closes the socket and aborts all messaging Also removes the livetime bindings.
 
 
 
+---
 #### `public template<typename IteratorT>`  <br/>`inline void write(IteratorT && begin,IteratorT && end,write_callback handler)` 
 
 Gracefully shuts the socket down.
 
 This function writes all the bytes from begin to end onto the stream. The handler function is called when the write operation completes. Do not (!) call write while another write operation is in progress!
 
+---
 #### `public inline virtual void write(std::vector< char > const & container,write_callback handler)` 
 
 This function writes the whole container onto the stream.
 
 The handler function is called when the write operation completes. Do not (!) call write while another write operation is in progress!
 
+---
 #### `public inline virtual void write(std::istream & stream,write_callback handler)` 
 
 This function writes the istream onto the tcp stream.
 
 The handler function is called when the write operation completes. Do not (!) call write while another write operation is in progress!
 
+---
 #### `public inline virtual void write(std::string const & string,write_callback handler)` 
 
 This function writes the string onto the tcp stream.
 
 The handler function is called when the write operation completes. Do not (!) call write while another write operation is in progress!
 
+---
 #### `public inline virtual void set_read_callback(read_callback const & new_read_callback)` 
 
 Sets the read callback, which is called when a read operation finishes.
 
 
 
+---
 #### `public inline virtual void read()` 
 
 Read more bytes into the buffer.
 
 This will overwrite the buffer.
 
+---
 #### `public inline virtual std::size_t ready_count() const` 
 
 Returns the amount of bytes that remain in the read buffer.
@@ -2428,6 +2652,7 @@ Returns the amount of bytes that remain in the read buffer.
 #### Returns
 A number of bytes that can be taken from the buffer.
 
+---
 #### `public inline virtual buffer_iterator begin() const` 
 
 Returns the beginning of the read buffer.
@@ -2435,6 +2660,7 @@ Returns the beginning of the read buffer.
 #### Returns
 An iterator to the read buffer.
 
+---
 #### `public inline virtual buffer_iterator end() const` 
 
 Returns the end of the read buffer.
@@ -2442,24 +2668,28 @@ Returns the end of the read buffer.
 #### Returns
 An iterator to the read buffer.
 
+---
 #### `public inline virtual std::vector< char > & get_read_buffer()` 
 
 Returns the read buffer.
 
 Used in [request_handler](#class-request_handler) class.
 
+---
 #### `public inline virtual `[`tcp_server_interface`](#class-tcp_server_interface)` * get_parent()` 
 
 Returns the tcp server behind this tcp connection.
 
 Do not abuse.
 
+---
 #### `public inline virtual boost::asio::ip::tcp::socket::lowest_layer_type * get_socket()` 
 
 Return the associated socket.
 
 
 
+---
 #### `public inline virtual std::string get_remote_address() const` 
 
 Returns the remote host address.
@@ -2467,6 +2697,7 @@ Returns the remote host address.
 #### Returns
 empty string on fail, or address on success.
 
+---
 #### `public inline virtual unsigned short get_remote_port() const` 
 
 Returns the remote host port.
@@ -2474,54 +2705,63 @@ Returns the remote host port.
 #### Returns
 0 on failure, or any other number that is the port (on success).
 
+---
 #### `protected `[`tcp_server_interface`](#class-tcp_server_interface)` * parent_` 
 
 
 
 
 
+---
 #### `protected std::unique_ptr< SocketT > socket_` 
 
 
 
 
 
+---
 #### `protected std::vector< char > buffer_` 
 
 
 
 
 
+---
 #### `protected std::vector< char > write_buffer_` 
 
 
 
 
 
+---
 #### `protected read_callback read_callback_inst_` 
 
 
 
 
 
+---
 #### `protected std::size_t bytes_ready_` 
 
 
 
 
 
+---
 #### `protected boost::asio::deadline_timer read_timeout_timer_` 
 
 
 
 
 
+---
 #### `protected std::atomic_bool closed_` 
 
 
 
 
 
+---
 #### `protected std::unique_ptr< `[`lifetime_binding`](#class-lifetime_binding)` > kept_alive_` 
 
 
@@ -2563,114 +2803,133 @@ Returns the remote host port.
 
 ## Members
 
+---
 #### `public void start()` 
 
 
 
 
 
+---
 #### `public void stop()` 
 
 
 
 
 
+---
 #### `public void shutdown()` 
 
 
 
 
 
+---
 #### `public void read()` 
 
 
 
 
 
+---
 #### `public void write(std::istream & stream,write_callback handler)` 
 
 
 
 
 
+---
 #### `public void write(std::string const & string,write_callback handler)` 
 
 
 
 
 
+---
 #### `public void write(std::vector< char > const & container,write_callback handler)` 
 
 
 
 
 
+---
 #### `public std::size_t ready_count() const` 
 
 
 
 
 
+---
 #### `public buffer_iterator begin() const` 
 
 
 
 
 
+---
 #### `public buffer_iterator end() const` 
 
 
 
 
 
+---
 #### `public std::vector< char > & get_read_buffer()` 
 
 
 
 
 
+---
 #### `public std::string get_remote_address() const` 
 
 
 
 
 
+---
 #### `public unsigned short get_remote_port() const` 
 
 
 
 
 
+---
 #### `public `[`tcp_server_interface`](#class-tcp_server_interface)` * get_parent()` 
 
 
 
 
 
+---
 #### `public void set_read_callback(read_callback const & new_read_callback)` 
 
 
 
 
 
+---
 #### `public boost::asio::ip::tcp::socket::lowest_layer_type * get_socket()` 
 
 
 
 
 
+---
 #### `public virtual  ~tcp_connection_interface() = default` 
 
 
 
 
 
+---
 #### `public `[`response_handler`](#class-response_handler)` & get_response_handler()` 
 
 
 
 
 
+---
 #### `public `[`request_handler`](#class-request_handler)` & get_request_handler()` 
 
 
@@ -2699,6 +2958,7 @@ Returns the remote host port.
 
 ## Members
 
+---
 #### `public  tcp_read_sink()` 
 
 
@@ -2706,12 +2966,14 @@ Returns the remote host port.
 #### Parameters
 * `max_bytes` The parameter configures the maximum amount of bytes that this sink accepts. If this number is exceeded,
 
+---
 #### `public virtual  ~tcp_read_sink() = default` 
 
 
 
 
 
+---
 #### `public uint64_t write(const char * data,uint64_t size)` 
 
 
@@ -2729,6 +2991,7 @@ Returns the remote host port.
 #### Returns
 Returns the actual amount of bytes written to the sink.
 
+---
 #### `public uint64_t write(std::vector< char > const & buffer,uint64_t amount)` 
 
 
@@ -2746,6 +3009,7 @@ Returns the actual amount of bytes written to the sink.
 #### Returns
 Returns the actual amount of bytes written to the sink.
 
+---
 #### `public uint64_t get_total_bytes_written() const` 
 
 
@@ -2753,6 +3017,7 @@ Returns the actual amount of bytes written to the sink.
 #### Returns
 Returns the total amount of bytes that were written using this particular sink instance.
 
+---
 #### `protected uint64_t written_bytes_` 
 
 
@@ -2783,24 +3048,28 @@ class tcp_secure_connection
 
 ## Members
 
+---
 #### `public  explicit tcp_secure_connection(`[`tcp_server_interface`](#class-tcp_server_interface)` * parent,ssl_socket_type * socket)` 
 
 
 
 
 
+---
 #### `public inline  ~tcp_secure_connection()` 
 
 
 
 
 
+---
 #### `public virtual void shutdown()` 
 
 
 
 
 
+---
 #### `public ssl_socket_type * get_secure_socket()` 
 
 
@@ -2830,18 +3099,21 @@ class tcp_secure_server
 
 ## Members
 
+---
 #### `public  tcp_secure_server(asio::io_service * service,std::unique_ptr< `[`ssl_context_interface`](#class-ssl_context_interface)` > context,error_callback on_error,`[`settings`](#class-settings)` setting)` 
 
 
 
 
 
+---
 #### `public  ~tcp_secure_server() = default` 
 
 
 
 
 
+---
 #### `protected virtual void do_accept()` 
 
 
@@ -2871,18 +3143,21 @@ class tcp_server
 
 ## Members
 
+---
 #### `public  tcp_server(asio::io_service * service,error_callback on_error,`[`settings`](#class-settings)` setting)` 
 
 
 
 
 
+---
 #### `public  ~tcp_server() = default` 
 
 
 
 
 
+---
 #### `protected virtual void do_accept()` 
 
 
@@ -2910,30 +3185,35 @@ class tcp_server
 
 ## Members
 
+---
 #### `public virtual  ~tcp_server_interface() = default` 
 
 
 
 
 
+---
 #### `public void start(std::string const & port,std::string const & host)` 
 
 
 
 
 
+---
 #### `public void stop()` 
 
 
 
 
 
+---
 #### `public `[`settings`](#class-settings)` get_settings() const` 
 
 
 
 
 
+---
 #### `public `[`connection_manager`](#class-connection_manager)` * get_connections()` 
 
 
@@ -2958,12 +3238,14 @@ class tcp_server
 
 ## Members
 
+---
 #### `public inline  tcp_stream_device(`[`tcp_connection_interface`](#class-tcp_connection_interface)` * connection)` 
 
 
 
 
 
+---
 #### `public inline std::streamsize read(char_type * s,std::streamsize n)` 
 
 
@@ -2993,12 +3275,14 @@ class tcp_stream_sink
 
 ## Members
 
+---
 #### `public  explicit tcp_stream_sink(std::ostream * sink)` 
 
 
 
 
 
+---
 #### `public virtual uint64_t write(const char * data,uint64_t size)` 
 
 
@@ -3016,6 +3300,7 @@ class tcp_stream_sink
 #### Returns
 Returns the actual amount of bytes written to the sink.
 
+---
 #### `public virtual uint64_t write(std::vector< char > const & buffer,uint64_t amount)` 
 
 
@@ -3056,18 +3341,21 @@ class tcp_string_sink
 
 ## Members
 
+---
 #### `public  explicit tcp_string_sink(std::string * sink)` 
 
 
 
 
 
+---
 #### `public uint64_t write(const char * data,std::size_t size)` 
 
 
 
 
 
+---
 #### `public uint64_t write(std::vector< char > const & buffer,std::size_t amount)` 
 
 
@@ -3098,24 +3386,28 @@ class thread_pooler
 
 ## Members
 
+---
 #### `public  thread_pooler(asio::io_service * context,std::size_t thread_count)` 
 
 
 
 
 
+---
 #### `public  ~thread_pooler()` 
 
 
 
 
 
+---
 #### `protected virtual void setup_impl()` 
 
 Setups the [async_model](#class-async_model).
 
 Must be overridden by the deriving class. The subclass can decide to call this by default on construction. There may be instances however, where setup on construction is undesirable, or impossible.
 
+---
 #### `protected virtual void teardown_impl()` 
 
 Tears down the internals.
@@ -3144,6 +3436,7 @@ class uuid_session_cookie_generator
 
 ## Members
 
+---
 #### `public  uuid_session_cookie_generator(bool secure,bool http_only,uint64_t max_age,std::string domain)` 
 
 UUID session generator using the given options.
@@ -3160,6 +3453,7 @@ UUID session generator using the given options.
 
 * `domain` the domain this cookie is valid for.
 
+---
 #### `public  uuid_session_cookie_generator(bool secure,uint64_t max_age,bool http_only,std::string domain)` 
 
 UUID session generator using the given options.
@@ -3197,6 +3491,7 @@ struct header_limitations_error
 
 ## Members
 
+---
 #### `public template<typename T>`  <br/>`inline  header_limitations_error(T && msg)` 
 
 
@@ -3225,36 +3520,42 @@ struct header_limitations_error
 
 ## Members
 
+---
 #### `public std::string method` 
 
 
 
 
 
+---
 #### `public std::string url` 
 
 
 
 
 
+---
 #### `public std::string protocol` 
 
 
 
 
 
+---
 #### `public std::string version` 
 
 
 
 
 
+---
 #### `public std::unordered_map< std::string, std::string > fields` 
 
 
 
 
 
+---
 #### `public std::unordered_map< std::string, std::string > cookies` 
 
 
@@ -3278,6 +3579,7 @@ struct header_limitations_error
 
 ## Members
 
+---
 #### `public bool trust_proxy` 
 
 
@@ -3303,18 +3605,21 @@ struct header_limitations_error
 
 ## Members
 
+---
 #### `public std::istream * stream` 
 
 
 
 
 
+---
 #### `public inline  stream_keeper(std::istream & stream)` 
 
 
 
 
 
+---
 #### `public inline  operator std::istream &()` 
 
 
