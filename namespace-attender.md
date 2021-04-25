@@ -8,7 +8,6 @@
 --------------------------------|---------------------------------------------
 `namespace `[``websocket``](namespace-websocket)    | 
 `namespace `[``internal``](namespace-internal)    | 
-`namespace `[``tests``](namespace-tests)    | 
 `namespace `[``@90``](namespace-@90)    | 
 `namespace `[``config``](namespace-config)    | 
 `class `[``async_model``](class-async_model)    | 
