@@ -13,7 +13,7 @@ An unsecure tcp connection.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public  explicit http_connection(`[`http_server_interface`](class-http_server_interface)` * parent,boost::asio::ip::tcp::socket && socket)` | 
+`public  explicit http_connection(`[`http_server_interface`](class-http_server_interface)` * parent,boost::asio::ip::tcp::socket && socket,final_callback const & on_timeout)` | 
 `public  ~http_connection() = default` | 
 `public inline virtual boost::system::error_code wait_write()` | 
 `public inline virtual boost::system::error_code wait_read()` | 
@@ -23,7 +23,7 @@ An unsecure tcp connection.
 
 
 ---
-#### `public  explicit http_connection(`[`http_server_interface`](class-http_server_interface)` * parent,boost::asio::ip::tcp::socket && socket)` 
+#### `public  explicit http_connection(`[`http_server_interface`](class-http_server_interface)` * parent,boost::asio::ip::tcp::socket && socket,final_callback const & on_timeout)` 
 
 
 

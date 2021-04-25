@@ -15,6 +15,7 @@ The server base, that combines common functionality of all server types.
 --------------------------------|---------------------------------------------
 `public  http_basic_server(asio::io_service * service,error_callback on_error,`[`settings`](class-settings)` setting)` | Creates a [http_basic_server](class-http_basic_server).
 `public  ~http_basic_server()` | Destructor.
+`public virtual boost::asio::ip::tcp::endpoint get_local_endpoint() const` | Returns the local endpoint (port and network interface).
 `public virtual void start(std::string const & port,std::string const & host)` | Starts the server on the port (0-65536 or "http", abides boost asio behaviour) on the interface "host".
 `public virtual void stop()` | Stops the server and terminates all connections.
 `public virtual `[`settings`](class-settings)` get_settings() const` | Returns a copy of the server settings.
@@ -73,6 +74,13 @@ Creates a [http_basic_server](class-http_basic_server).
 #### `public  ~http_basic_server()` 
 
 Destructor.
+
+
+
+---
+#### `public virtual boost::asio::ip::tcp::endpoint get_local_endpoint() const` 
+
+Returns the local endpoint (port and network interface).
 
 
 

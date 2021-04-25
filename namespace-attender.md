@@ -8,6 +8,7 @@
 --------------------------------|---------------------------------------------
 `namespace `[``websocket``](namespace-websocket)    | 
 `namespace `[``internal``](namespace-internal)    | 
+`namespace `[``tests``](namespace-tests)    | 
 `namespace `[``@90``](namespace-@90)    | 
 `namespace `[``config``](namespace-config)    | 
 `class `[``async_model``](class-async_model)    | 
@@ -38,7 +39,7 @@
 `class `[``path_part``](class-path_part)    | 
 `class `[``producer``](class-producer)    | This represents an object that produces sendable streamable data.
 `class `[``request_handler``](class-request_handler)    | The [request_handler](class-request_handler) is for anything request and reading related.
-`class `[``request_header``](class-request_header)    | 
+`class `[``request_header``](class-request_header)    | Parser and storage for http header with access methods.
 `class `[``request_parser``](class-request_parser)    | 
 `class `[``request_router``](class-request_router)    | The request router maps paths to handler functions.
 `class `[``response_handler``](class-response_handler)    | The [response_handler](class-response_handler) is for everything writing and sending related.

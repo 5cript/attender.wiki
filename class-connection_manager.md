@@ -10,8 +10,8 @@ The connection manager holds all active connections.
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `public  ~connection_manager()` | 
-`public template<typename T,typename SocketT>`  <br/>`inline `[`http_connection_interface`](class-http_connection_interface)` * create(`[`http_server_interface`](class-http_server_interface)` * server,SocketT * socket)` | Add a connection to the manager.
-`public template<typename T,typename SocketT>`  <br/>`inline `[`http_connection_interface`](class-http_connection_interface)` * create(`[`http_server_interface`](class-http_server_interface)` * server,SocketT && socket)` | Add a connection to the manager.
+`public template<typename T,typename SocketT>`  <br/>`inline `[`http_connection_interface`](class-http_connection_interface)` * create(`[`http_server_interface`](class-http_server_interface)` * server,SocketT * socket,final_callback const & on_timeout)` | Add a connection to the manager.
+`public template<typename T,typename SocketT>`  <br/>`inline `[`http_connection_interface`](class-http_connection_interface)` * create(`[`http_server_interface`](class-http_server_interface)` * server,SocketT && socket,final_callback const & on_timeout)` | Add a connection to the manager.
 `public void clear()` | Remove and terminate all connections.
 `public void remove(`[`http_connection_interface`](class-http_connection_interface)` * connection)` | Remove and terminate the given connection.
 `public std::size_t count() const` | 
@@ -27,7 +27,7 @@ The connection manager holds all active connections.
 
 
 ---
-#### `public template<typename T,typename SocketT>`  <br/>`inline `[`http_connection_interface`](class-http_connection_interface)` * create(`[`http_server_interface`](class-http_server_interface)` * server,SocketT * socket)` 
+#### `public template<typename T,typename SocketT>`  <br/>`inline `[`http_connection_interface`](class-http_connection_interface)` * create(`[`http_server_interface`](class-http_server_interface)` * server,SocketT * socket,final_callback const & on_timeout)` 
 
 Add a connection to the manager.
 
@@ -44,7 +44,7 @@ Add a connection to the manager.
 **Returns**: The new connection object.
 
 ---
-#### `public template<typename T,typename SocketT>`  <br/>`inline `[`http_connection_interface`](class-http_connection_interface)` * create(`[`http_server_interface`](class-http_server_interface)` * server,SocketT && socket)` 
+#### `public template<typename T,typename SocketT>`  <br/>`inline `[`http_connection_interface`](class-http_connection_interface)` * create(`[`http_server_interface`](class-http_server_interface)` * server,SocketT && socket,final_callback const & on_timeout)` 
 
 Add a connection to the manager.
 

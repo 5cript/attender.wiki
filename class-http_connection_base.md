@@ -13,8 +13,8 @@ A [http_connection_base](class-http_connection_base) provides common functionali
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public inline  explicit http_connection_base(`[`http_server_interface`](class-http_server_interface)` * parent,SocketT * socket)` | 
-`public inline  explicit http_connection_base(`[`http_server_interface`](class-http_server_interface)` * parent,SocketT && socket,SocketT &&)` | 
+`public inline  explicit http_connection_base(`[`http_server_interface`](class-http_server_interface)` * parent,SocketT * socket,final_callback const & on_timeout)` | 
+`public inline  explicit http_connection_base(`[`http_server_interface`](class-http_server_interface)` * parent,SocketT && socket,SocketT &&,final_callback const & on_timeout)` | 
 `public inline  ~http_connection_base()` | 
 `public inline virtual void start()` | Starts asynchronous reading.
 `public inline virtual void stop()` | Closes the socket and aborts all messaging Also removes the livetime bindings.
@@ -42,19 +42,20 @@ A [http_connection_base](class-http_connection_base) provides common functionali
 `protected boost::asio::deadline_timer read_timeout_timer_` | 
 `protected std::atomic_bool closed_` | 
 `protected std::unique_ptr< `[`lifetime_binding`](class-lifetime_binding)` > kept_alive_` | 
+`protected final_callback on_timeout_` | 
 
 ## Members
 
 
 ---
-#### `public inline  explicit http_connection_base(`[`http_server_interface`](class-http_server_interface)` * parent,SocketT * socket)` 
+#### `public inline  explicit http_connection_base(`[`http_server_interface`](class-http_server_interface)` * parent,SocketT * socket,final_callback const & on_timeout)` 
 
 
 
 
 
 ---
-#### `public inline  explicit http_connection_base(`[`http_server_interface`](class-http_server_interface)` * parent,SocketT && socket,SocketT &&)` 
+#### `public inline  explicit http_connection_base(`[`http_server_interface`](class-http_server_interface)` * parent,SocketT && socket,SocketT &&,final_callback const & on_timeout)` 
 
 
 
@@ -244,6 +245,13 @@ Returns the remote host port.
 
 ---
 #### `protected std::unique_ptr< `[`lifetime_binding`](class-lifetime_binding)` > kept_alive_` 
+
+
+
+
+
+---
+#### `protected final_callback on_timeout_` 
 
 
 
