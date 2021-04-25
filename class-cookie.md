@@ -20,6 +20,7 @@ A cookie helper class that contains cookie data and provides utilitarian functio
 `public `[`cookie`](class-cookie)` & set_domain(std::string const & domain)` | Set the Domain attribute of the cookie.
 `public `[`cookie`](class-cookie)` & set_path(std::string const & path)` | Set the path on which the cookie shall be accessible from.
 `public `[`cookie`](class-cookie)` & set_max_age(uint64_t age)` | Set the path on which the cookie shall be accessible from.
+`public `[`cookie`](class-cookie)` & set_same_site(std::string const & same_site)` | 
 `public std::string get_name() const` | Returns the cookie name.
 `public std::string get_value() const` | Returns the cookie value.
 `public bool is_secure() const` | Returns whether the cookie is secure or not.
@@ -27,6 +28,7 @@ A cookie helper class that contains cookie data and provides utilitarian functio
 `public std::string get_path() const` | Returns the path attribution.
 `public std::string get_domain() const` | Returns the domain attribution.
 `public uint64_t get_max_age() const` | Get the maximum age of the cookie.
+`public std::string get_same_site() const` | 
 `public std::string to_set_cookie_string() const` | Creates a set cookie string.
 
 ## Members
@@ -115,6 +117,13 @@ Set the path on which the cookie shall be accessible from.
 
 
 ---
+#### `public `[`cookie`](class-cookie)` & set_same_site(std::string const & same_site)` 
+
+
+
+
+
+---
 #### `public std::string get_name() const` 
 
 Returns the cookie name.
@@ -160,6 +169,13 @@ Returns the domain attribution.
 #### `public uint64_t get_max_age() const` 
 
 Get the maximum age of the cookie.
+
+
+
+---
+#### `public std::string get_same_site() const` 
+
+
 
 
 

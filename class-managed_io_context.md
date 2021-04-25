@@ -9,7 +9,7 @@
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public inline constexpr managed_io_context()` | 
+`public template<typename... Forwards>`  <br/>`inline constexpr managed_io_context(Forwards &&... args)` | 
 `public inline constexpr asio::io_service * get_io_service() noexcept` | Returns the encapsulated io_service, for use.
 `public  managed_io_context(const `[`managed_io_context`](class-managed_io_context)` &) = delete` | 
 `public `[`managed_io_context`](class-managed_io_context)` & operator=(const `[`managed_io_context`](class-managed_io_context)` &) = delete` | 
@@ -18,7 +18,7 @@
 
 
 ---
-#### `public inline constexpr managed_io_context()` 
+#### `public template<typename... Forwards>`  <br/>`inline constexpr managed_io_context(Forwards &&... args)` 
 
 
 

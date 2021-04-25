@@ -10,12 +10,13 @@
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `public  request_parser()` | 
-`public bool feed(`[`tcp_connection_interface`](class-tcp_connection_interface)` * connection)` | 
+`public bool feed(`[`http_connection_interface`](class-http_connection_interface)` * connection)` | 
 `public `[`request_header`](class-request_header)` get_header() const` | 
 `public bool finished() const` | 
 `public std::string & get_buffer()` | Returns the header buffer.
 `public std::string read_front(size_type length)` | Returns the first 'length' bytes from the header buffer and remote this from the buffer.
 `public bool is_buffer_empty() const` | 
+`public void rewind()` | Rewind the header parser to header entries.
 `public boost::optional< std::string > get_field(std::string const & key) const` | 
 
 ## Members
@@ -29,7 +30,7 @@
 
 
 ---
-#### `public bool feed(`[`tcp_connection_interface`](class-tcp_connection_interface)` * connection)` 
+#### `public bool feed(`[`http_connection_interface`](class-http_connection_interface)` * connection)` 
 
 
 
@@ -76,6 +77,13 @@ Returns the first 'length' bytes from the header buffer and remote this from the
 
 
 **Returns**: [get_buffer()](class-get_buffer()).empty();
+
+---
+#### `public void rewind()` 
+
+Rewind the header parser to header entries.
+
+Required for 100-continue.
 
 ---
 #### `public boost::optional< std::string > get_field(std::string const & key) const` 

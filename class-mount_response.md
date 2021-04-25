@@ -12,6 +12,8 @@ A mount response is like a [response_handler](class-response_handler), but has m
 `public `[`mount_response`](class-mount_response)` & append(std::string const & field,std::string const & value)` | Appends the specified value to the HTTP response header field.
 `public `[`mount_response`](class-mount_response)` & set(std::string const & field,std::string const & value)` | Sets the response�s HTTP header field to value.
 `public `[`mount_response`](class-mount_response)` & try_set(std::string const & field,std::string const & value)` | Sets the response�s HTTP header field to value, if not set.
+`public `[`mount_response`](class-mount_response)` & status(int status)` | Sets the response code.
+`public int get_status() const` | Gets the response code.
 `public void to_response(`[`response_handler`](class-response_handler)` & res) const` | 
 
 ## Members
@@ -70,6 +72,27 @@ Sets the response�s HTTP header field to value, if not set.
 
 
 **Returns**: *this for chaining.
+
+---
+#### `public `[`mount_response`](class-mount_response)` & status(int status)` 
+
+Sets the response code.
+
+#### Parameters
+* `code` A response code 1xx, 2xx, 3xx, 4xx or 5xx
+
+
+
+
+
+**Returns**: *this for chaining.
+
+---
+#### `public int get_status() const` 
+
+Gets the response code.
+
+**Returns**: A response code 1xx, 2xx, 3xx, 4xx or 5xx
 
 ---
 #### `public void to_response(`[`response_handler`](class-response_handler)` & res) const` 

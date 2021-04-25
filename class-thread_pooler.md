@@ -13,7 +13,7 @@ class thread_pooler
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public  thread_pooler(asio::io_service * context,std::size_t thread_count)` | 
+`public  thread_pooler(asio::io_service * context,std::size_t thread_count,std::function< void()> initAction,std::function< void(std::exception const &)> exceptAction)` | 
 `public  ~thread_pooler()` | 
 `protected virtual void setup_impl()` | Setups the [async_model](class-async_model).
 `protected virtual void teardown_impl()` | Tears down the internals.
@@ -22,7 +22,7 @@ class thread_pooler
 
 
 ---
-#### `public  thread_pooler(asio::io_service * context,std::size_t thread_count)` 
+#### `public  thread_pooler(asio::io_service * context,std::size_t thread_count,std::function< void()> initAction,std::function< void(std::exception const &)> exceptAction)` 
 
 
 

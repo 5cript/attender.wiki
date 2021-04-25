@@ -13,7 +13,7 @@
 `public uint64_t size()` | Returns the amount of session in the session storage.
 `public std::string create_session()` | Create a session and return the id.
 `public void delete_session(std::string const & id)` | Used to kill a specific session.
-`public bool get_session(std::string const & id,`[`session`](class-session)` & session)` | Get a session from the storage.
+`public bool get_session(std::string const & id,`[`session`](class-session)` * session)` | Get a session from the storage.
 `public bool set_session(std::string const & id,`[`session`](class-session)` const & session)` | Get a session from the storage.
 `public virtual  ~session_storage_interface() = default` | 
 
@@ -49,7 +49,7 @@ Used to kill a specific session.
 
 
 ---
-#### `public bool get_session(std::string const & id,`[`session`](class-session)` & session)` 
+#### `public bool get_session(std::string const & id,`[`session`](class-session)` * session)` 
 
 Get a session from the storage.
 
@@ -57,7 +57,7 @@ Get a session from the storage.
 * `id` The session id. 
 
 
-* `data` [out] Some sort of session. 
+* `session` [out] Some sort of session. Is ignored if session is nullptr 
 
 
 

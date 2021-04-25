@@ -2,7 +2,7 @@
 
 ```
 struct header_limitations_error
-  : public runtime_error
+  : public std::runtime_error
 ```  
 
 

@@ -9,16 +9,21 @@ The [request_handler](class-request_handler) is for anything request and reading
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public  explicit request_handler(`[`tcp_connection_interface`](class-tcp_connection_interface)` * connection) noexcept` | 
+`public  explicit request_handler(`[`http_connection_interface`](class-http_connection_interface)` * connection) noexcept` | 
 `public  ~request_handler()` | 
 `public `[`request_header`](class-request_header)` get_header() const` | Returns the request header.
+`public bool accept_and_continue(std::function< void(boost::system::error_code)> const & continuation)` | In case of Expect 100 continue headers, write out a continue message if you want to continue and receive the body.
+`public bool expects_continue() const` | Returns true if a "Expect: 100-continue" header entry is present.
 `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::ostream & stream,size_type max)` | Reads tcp-stream contents to the provided sink (in this case an ostream).
 `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::string & str,size_type max)` | Reads tcp-stream contents to the provided sink (in this case a string).
+`public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::shared_ptr< `[`http_read_sink`](class-http_read_sink)` > sink,size_type max)` | Reads tcp-stream contents to the provided sink (in this case a customary sink).
 `public size_type get_read_amount() const` | Returns the amount of total bytes read in the last read call that was issued.
 `public std::string hostname() const` | Contains the hostname derived from the Host HTTP header.
 `public std::string ip() const` | Contains the remote IP address of the request.
+`public unsigned short port() const` | Contains the remote port address of the request.
 `public std::string method() const` | Returns a string corresponding to the HTTP method of the request: GET, POST, PUT, and so on.
 `public std::string url() const` | Returns the original request url.
+`public std::string ipv6Address() const` | Returns ip and port in ipv6 format with port.
 `public std::string param(std::string const & key) const` | Returns parsed path parameters by key.
 `public std::string path() const` | Contains the path part of the request URL.
 `public std::string protocol() const` | Returns the underlying protocol.
@@ -31,7 +36,7 @@ The [request_handler](class-request_handler) is for anything request and reading
 
 
 ---
-#### `public  explicit request_handler(`[`tcp_connection_interface`](class-tcp_connection_interface)` * connection) noexcept` 
+#### `public  explicit request_handler(`[`http_connection_interface`](class-http_connection_interface)` * connection) noexcept` 
 
 
 
@@ -50,6 +55,27 @@ The [request_handler](class-request_handler) is for anything request and reading
 Returns the request header.
 
 **Returns**: A http request header.
+
+---
+#### `public bool accept_and_continue(std::function< void(boost::system::error_code)> const & continuation)` 
+
+In case of Expect 100 continue headers, write out a continue message if you want to continue and receive the body.
+
+#### Parameters
+* `the` function called after the write completes. Dont directly continue or you cannot technically be sure that, the whole write completed before you continue using the connection. 
+
+
+
+
+
+**Returns**: returns false if no expect-continue header is present. CONTINUATION IS NOT CALLED.
+
+---
+#### `public bool expects_continue() const` 
+
+Returns true if a "Expect: 100-continue" header entry is present.
+
+Also use this if YOU (as server) want a 100 expect routine. Body reading is at your disposal after all and you can chose to outright close and fail if the client bombards you.
 
 ---
 #### `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::ostream & stream,size_type max)` 
@@ -84,6 +110,20 @@ Do not start multiple read operations at the same time! This will crash you!
 * `max` The maximum amount of bytes to read. If max = 0, there is no limit.
 
 ---
+#### `public `[`callback_wrapper`](class-callback_wrapper)` & read_body(std::shared_ptr< `[`http_read_sink`](class-http_read_sink)` > sink,size_type max)` 
+
+Reads tcp-stream contents to the provided sink (in this case a customary sink).
+
+Do not start multiple read operations at the same time! This will crash you!
+
+
+#### Parameters
+* `sink` A customary sink. The request will share the shared_ptr with you. 
+
+
+* `max` The maximum amount of bytes to read. If max = 0, there is no limit.
+
+---
 #### `public size_type get_read_amount() const` 
 
 Returns the amount of total bytes read in the last read call that was issued.
@@ -111,6 +151,16 @@ This ip is taken from the system.
 **Returns**: remote ip.
 
 ---
+#### `public unsigned short port() const` 
+
+Contains the remote port address of the request.
+
+This port is taken from the system.
+
+
+**Returns**: remote port.
+
+---
 #### `public std::string method() const` 
 
 Returns a string corresponding to the HTTP method of the request: GET, POST, PUT, and so on.
@@ -123,6 +173,13 @@ Returns a string corresponding to the HTTP method of the request: GET, POST, PUT
 Returns the original request url.
 
 **Returns**: request url.
+
+---
+#### `public std::string ipv6Address() const` 
+
+Returns ip and port in ipv6 format with port.
+
+**Returns**: An address in this format: [::1]:1234
 
 ---
 #### `public std::string param(std::string const & key) const` 

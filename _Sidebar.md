@@ -4,8 +4,8 @@
 
 [response](class-response_handler)
 
-[tcp_basic_server](class-tcp_basic_server)
+[http_basic_server](class-http_basic_server)
 
-[tcp_server](class-tcp_server)
+[http_server](class-http_server)
 
-[tcp_secure_server](class-tcp_secure_server)
+[http_secure_server](class-http_secure_server)
